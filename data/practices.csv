@@ -1,0 +1,101 @@
+﻿question,parameter_id,file,answer
+How is the base FAR set?,FAR-1,mohua.csv,"By land use, plot size and plan"
+How is the base FAR set?,FAR-1,gujarat.csv,By zone or location
+How is the base FAR set?,FAR-1,maharashtra.csv,By zone or location
+How is the base FAR set?,FAR-1,mumbai.csv,By zone or location
+How is the base FAR set?,FAR-1,delhi-mpd-2047.csv,By plot size
+How is the base FAR set?,FAR-1,haryana.csv,By building use
+How is the base FAR set?,FAR-1,rajasthan.csv,By building use
+How is the base FAR set?,FAR-1,uttar-pradesh.csv,By plot size
+How is the base FAR set?,FAR-1,andhra-pradesh.csv,No FAR limit
+How is the base FAR set?,FAR-1,bihar.csv,One value for all plots
+What limits the maximum FAR?,FAR-4,mohua.csv,No national rule
+What limits the maximum FAR?,FAR-4,gujarat.csv,Road width
+What limits the maximum FAR?,FAR-4,maharashtra.csv,Road width
+What limits the maximum FAR?,FAR-4,mumbai.csv,Road width
+What limits the maximum FAR?,FAR-4,delhi-mpd-2047.csv,Fixed by use
+What limits the maximum FAR?,FAR-4,haryana.csv,Fixed by use
+What limits the maximum FAR?,FAR-4,rajasthan.csv,No upper limit
+What limits the maximum FAR?,FAR-4,uttar-pradesh.csv,Road width
+What limits the maximum FAR?,FAR-4,andhra-pradesh.csv,No upper limit
+What limits the maximum FAR?,FAR-4,bihar.csv,No upper limit
+How is extra FAR charged?,FAR-2,mohua.csv,"Allowed, rate not in sheet"
+How is extra FAR charged?,FAR-2,gujarat.csv,Share of land rate
+How is extra FAR charged?,FAR-2,maharashtra.csv,Share of land rate
+How is extra FAR charged?,FAR-2,mumbai.csv,Share of land rate
+How is extra FAR charged?,FAR-2,delhi-mpd-2047.csv,Share of land rate
+How is extra FAR charged?,FAR-2,haryana.csv,Fixed rate per sq m by zone
+How is extra FAR charged?,FAR-2,rajasthan.csv,Share of land rate
+How is extra FAR charged?,FAR-2,uttar-pradesh.csv,"Allowed, rate not in sheet"
+How is extra FAR charged?,FAR-2,andhra-pradesh.csv,No general provision
+How is extra FAR charged?,FAR-2,bihar.csv,"Allowed, rate not in sheet"
+Can development rights be transferred (TDR)?,FAR-3,mohua.csv,"Yes, no limit given"
+Can development rights be transferred (TDR)?,FAR-3,gujarat.csv,"Yes, no limit given"
+Can development rights be transferred (TDR)?,FAR-3,maharashtra.csv,"Yes, with a figure"
+Can development rights be transferred (TDR)?,FAR-3,mumbai.csv,"Yes, with a figure"
+Can development rights be transferred (TDR)?,FAR-3,delhi-mpd-2047.csv,"Yes, no limit given"
+Can development rights be transferred (TDR)?,FAR-3,haryana.csv,"Yes, with a figure"
+Can development rights be transferred (TDR)?,FAR-3,rajasthan.csv,"Yes, with a figure"
+Can development rights be transferred (TDR)?,FAR-3,uttar-pradesh.csv,"Yes, with a figure"
+Can development rights be transferred (TDR)?,FAR-3,andhra-pradesh.csv,"Yes, with a figure"
+Can development rights be transferred (TDR)?,FAR-3,bihar.csv,No provision found
+What limits building height?,HT-1,mohua.csv,Road width
+What limits building height?,HT-1,gujarat.csv,Road width
+What limits building height?,HT-1,maharashtra.csv,Road width
+What limits building height?,HT-1,mumbai.csv,Road width
+What limits building height?,HT-1,delhi-mpd-2047.csv,Limit for houses only
+What limits building height?,HT-1,haryana.csv,Limit for houses only
+What limits building height?,HT-1,rajasthan.csv,Road width and plot size
+What limits building height?,HT-1,uttar-pradesh.csv,Limit for houses only
+What limits building height?,HT-1,andhra-pradesh.csv,Road width and plot size
+What limits building height?,HT-1,bihar.csv,No general limit
+How is ground coverage controlled?,GC-1,mohua.csv,Fixed percentage
+How is ground coverage controlled?,GC-1,gujarat.csv,Not clear in sheet
+How is ground coverage controlled?,GC-1,maharashtra.csv,"No percentage, setbacks decide"
+How is ground coverage controlled?,GC-1,mumbai.csv,"No percentage, setbacks decide"
+How is ground coverage controlled?,GC-1,delhi-mpd-2047.csv,Fixed percentage
+How is ground coverage controlled?,GC-1,haryana.csv,Fixed percentage
+How is ground coverage controlled?,GC-1,rajasthan.csv,Percentage on larger plots only
+How is ground coverage controlled?,GC-1,uttar-pradesh.csv,"No percentage, setbacks decide"
+How is ground coverage controlled?,GC-1,andhra-pradesh.csv,"No percentage, setbacks decide"
+How is ground coverage controlled?,GC-1,bihar.csv,No provision found
+What are setbacks based on?,SET-1,mohua.csv,Building height
+What are setbacks based on?,SET-1,gujarat.csv,"Road width (front), plot size (rest)"
+What are setbacks based on?,SET-1,maharashtra.csv,Road width
+What are setbacks based on?,SET-1,mumbai.csv,Road width
+What are setbacks based on?,SET-1,delhi-mpd-2047.csv,Plot size
+What are setbacks based on?,SET-1,haryana.csv,Plot size
+What are setbacks based on?,SET-1,rajasthan.csv,"Road width (front), plot size (rest)"
+What are setbacks based on?,SET-1,uttar-pradesh.csv,Plot size
+What are setbacks based on?,SET-1,andhra-pradesh.csv,Plot size
+What are setbacks based on?,SET-1,bihar.csv,Building height
+How is parking for flats calculated?,PARK-2,mohua.csv,Cars per sq m built
+How is parking for flats calculated?,PARK-2,gujarat.csv,Share of floor area
+How is parking for flats calculated?,PARK-2,maharashtra.csv,"Cars per flat, by flat size"
+How is parking for flats calculated?,PARK-2,mumbai.csv,"Cars per flat, by flat size"
+How is parking for flats calculated?,PARK-2,delhi-mpd-2047.csv,"Cars per flat, by flat size"
+How is parking for flats calculated?,PARK-2,haryana.csv,Same for every flat
+How is parking for flats calculated?,PARK-2,rajasthan.csv,Cars per sq m built
+How is parking for flats calculated?,PARK-2,uttar-pradesh.csv,"Cars per flat, by flat size"
+How is parking for flats calculated?,PARK-2,andhra-pradesh.csv,Share of floor area
+How is parking for flats calculated?,PARK-2,bihar.csv,Same for every flat
+Is there a minimum plot for group housing?,PLOT-2,mohua.csv,"Yes, below 4,000 sq m"
+Is there a minimum plot for group housing?,PLOT-2,gujarat.csv,No minimum
+Is there a minimum plot for group housing?,PLOT-2,maharashtra.csv,"Yes, 4,000 sq m or more"
+Is there a minimum plot for group housing?,PLOT-2,mumbai.csv,"Yes, 4,000 sq m or more"
+Is there a minimum plot for group housing?,PLOT-2,delhi-mpd-2047.csv,"Yes, below 4,000 sq m"
+Is there a minimum plot for group housing?,PLOT-2,haryana.csv,"Yes, 4,000 sq m or more"
+Is there a minimum plot for group housing?,PLOT-2,rajasthan.csv,"Yes, 4,000 sq m or more"
+Is there a minimum plot for group housing?,PLOT-2,uttar-pradesh.csv,"Yes, below 4,000 sq m"
+Is there a minimum plot for group housing?,PLOT-2,andhra-pradesh.csv,"Yes, 4,000 sq m or more"
+Is there a minimum plot for group housing?,PLOT-2,bihar.csv,No minimum
+Where is mixed use allowed?,MIX-1,mohua.csv,By zone and road width
+Where is mixed use allowed?,MIX-1,gujarat.csv,By zone and road width
+Where is mixed use allowed?,MIX-1,maharashtra.csv,By zone and road width
+Where is mixed use allowed?,MIX-1,mumbai.csv,By zone and road width
+Where is mixed use allowed?,MIX-1,delhi-mpd-2047.csv,"Only on set streets, plots or shares"
+Where is mixed use allowed?,MIX-1,haryana.csv,"Only on set streets, plots or shares"
+Where is mixed use allowed?,MIX-1,rajasthan.csv,"Only on set streets, plots or shares"
+Where is mixed use allowed?,MIX-1,uttar-pradesh.csv,"Only on set streets, plots or shares"
+Where is mixed use allowed?,MIX-1,andhra-pradesh.csv,In any building that meets each use's rules
+Where is mixed use allowed?,MIX-1,bihar.csv,Anywhere unless prohibited

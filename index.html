@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>State building regulations compared</title>
+<style>
+:root{color-scheme:light;--page:#f5f6f8;--card:#fff;--ink:#191919;--mute:#5d6168;--line:#dfe2e7;--accent:#1b64be;--mark:#257de0;--wash:#eaf2fc;--h0:#f0f1f3;--h1:#cce3fd;--h2:#84b9f3;--h3:#1b64be;--h3t:#fff;--ht:#191919;--warn:#fff6dd;--warnl:#e5c565}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111214;--card:#191919;--ink:#efefef;--mute:#a5a8ad;--line:#34363a;--accent:#84b9f3;--mark:#338ced;--wash:#1c2b3e;--h0:#26282b;--h1:#0e3d7e;--h2:#1b64be;--h3:#84b9f3;--h3t:#111;--ht:#efefef;--warn:#322b17;--warnl:#6e5b22}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:var(--card);border-bottom:1px solid var(--line)}header .wrap{padding-top:22px}
+h1{font-size:25px;line-height:1.2;margin:0 0 4px;letter-spacing:-.01em}h2{font-size:18px;margin:0 0 4px}h3{font-size:15px;margin:0}
+p{margin:0}.mute{color:var(--mute)}.small{font-size:13px}
+nav{display:flex;gap:22px;margin-top:16px;overflow-x:auto}nav button{background:none;border:0;border-bottom:3px solid transparent;padding:8px 0 9px;font:inherit;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap}
+nav button[aria-current=page]{color:var(--accent);border-color:var(--accent)}
+main{padding:22px 0 50px}.bar{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-bottom:18px}
+label.f{display:grid;gap:4px;font-size:13px;color:var(--mute);min-width:0;max-width:100%}
+select,input[type=search]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-height:40px;max-width:100%}
+label.f.grow{flex:1 1 320px}label.f.grow>*{width:100%}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;min-height:40px;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.kpis{display:flex;flex-wrap:wrap;gap:10px 44px;margin-bottom:22px}.kpis b{display:block;font-size:30px;line-height:1.15}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:18px;min-width:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}.two .card{margin:0}
+.two{margin-bottom:18px}
+.rr{display:grid;grid-template-columns:128px 1fr 92px;gap:10px;align-items:center;min-height:32px;border-radius:4px;font-size:13px}
+.rr:hover,.rr:focus{background:var(--wash)}.rr .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.tr{position:relative;height:24px}.tr:before{content:"";position:absolute;left:0;right:0;top:12px;border-top:1px solid var(--line)}
+.mk{position:absolute;top:7px;height:10px;border-radius:5px;background:var(--mark);min-width:10px}.mk.d{background:var(--card);border:2px solid var(--mark)}
+.ax{display:grid;grid-template-columns:128px 1fr 92px;gap:10px;font-size:12px;color:var(--mute)}.ax div{display:flex;justify-content:space-between}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin:8px 0 10px}.key span{display:flex;align-items:center;gap:6px}.key i{width:18px;height:10px;border-radius:5px;background:var(--mark)}.key i.d{background:none;border:2px solid var(--mark)}.key i.dot{width:10px}.key i.ml{width:0;height:14px;border-radius:0;background:none;border-left:2px solid var(--ink)}
+.sc{overflow-x:auto}table{border-collapse:separate;border-spacing:2px;width:100%;font-size:13px}th{font-weight:600;text-align:left;padding:5px 8px;vertical-align:bottom}td{padding:0}
+table.hm th[scope=row]{white-space:nowrap;position:sticky;left:0;background:var(--card)}
+.hm td button{width:100%;min-width:62px;height:32px;border:0;border-radius:3px;font:inherit;cursor:pointer;color:var(--ht);font-variant-numeric:tabular-nums}
+.hm td button:hover{outline:2px solid var(--ink)}
+.c0{background:var(--h0)}.c1{background:var(--h1)}.c2{background:var(--h2)}.hm td button.c3{background:var(--h3);color:var(--h3t)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px}.grid .card{margin:0}
+.val{white-space:pre-line;overflow-wrap:anywhere;margin-top:8px;font-size:14px}.none{color:var(--mute);font-style:italic}
+.pr{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:6px 24px;padding:14px 0;border-top:1px solid var(--line)}.pr .val{margin:0}.pr>.link{align-self:start}
+.pr.p2{grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,1fr)}
+.link{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--accent);text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.reform{border-left:0;background:var(--wash)}.msg{background:var(--warn);border:1px solid var(--warnl);border-radius:8px;padding:12px 16px;margin-bottom:18px}
+mark{background:#ffe08a;color:#191919}
+#tip{position:fixed;z-index:9;pointer-events:none;max-width:280px;background:var(--ink);color:var(--card);padding:8px 11px;border-radius:6px;font-size:13px}#tip b{display:block}
+.lead{max-width:75ch;margin-bottom:16px}.md{position:absolute;top:3px;height:18px;border-left:2px solid var(--ink);margin-left:-1px;opacity:.55}
+.rr.tx{grid-template-columns:128px 1fr}.rr.tx .v{font-weight:400}.rr.on,.op.on{background:var(--wash)}.rr.on span:first-child{font-weight:700}
+.nat{border-top:1px solid var(--line);margin-top:4px;padding-top:4px}.op{padding:7px 8px;margin:0 -8px;border-radius:6px}.ot{display:flex;justify-content:space-between;gap:12px}.ot b{white-space:nowrap}.ob{height:10px;margin:4px 0;background:var(--h0);border-radius:0 4px 4px 0}.ob i{display:block;height:100%;background:var(--mark);border-radius:0 4px 4px 0}
+.foot{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:10px;padding-top:10px}details{margin:12px 0 8px;font-size:13px}summary{cursor:pointer;color:var(--mute)}.src th{white-space:nowrap;vertical-align:top;padding:3px 8px 3px 0}.src td{padding:3px 0}
+@media(max-width:640px){.pr,.pr.p2{grid-template-columns:1fr}.rr,.ax{grid-template-columns:98px 1fr 78px}.kpis{gap:12px 28px}.kpis b{font-size:25px}}
+@media print{nav,.bar{display:none}}
+</style></head><body>
+<header><div class="wrap"><h1>State building regulations compared</h1><p class="mute" id="sub">Loading data…</p><nav id="nav" aria-label="Views"></nav></div></header>
+<main><div class="wrap" id="app"></div></main><div id="tip" hidden></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+function h(t,a,...k){const e=document.createElement(t);for(const x in a||{}){const v=a[x];if(v==null||v===false)continue;if(x.startsWith("on"))e.addEventListener(x.slice(2),v);else if(x==="class")e.className=v;else if(x==="value")e.value=v;else if(x==="checked"||x==="selected")e[x]=v;else e.setAttribute(x,v)}
+for(const c of k.flat())if(c!=null&&c!==false)e.append(c);return e}
+function parse(t){t=t.replace(/^\uFEFF/,"");const R=[];let r=[],c="",q=false;for(let i=0;i<t.length;i++){const x=t[i];if(q){if(x==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=x}else if(x==='"')q=true;else if(x===","){r.push(c);c=""}else if(x==="\n"||x==="\r"){if(x==="\r"&&t[i+1]==="\n")i++;r.push(c);R.push(r);r=[];c=""}else c+=x}
+if(c||r.length){r.push(c);R.push(r)}const H=(R.shift()||[]).map(s=>s.trim());return R.filter(r=>r.some(s=>s.trim())).map(r=>Object.fromEntries(H.map((k,i)=>[k,(r[i]||"").trim()])))}
+async function get(n,opt){if(window.PREVIEW_DATA){if(n in PREVIEW_DATA)return parse(PREVIEW_DATA[n]);if(opt)return[];throw Error(n)}
+const r=await fetch("data/"+encodeURIComponent(n),{cache:"no-cache"}).catch(()=>null);if(!r||!r.ok){if(opt)return[];throw Error(n)}return parse(await r.text())}
+const S={view:"overview",param:"",reg:"",reg2:"",state:"",q:"",all:false,mark:"",proj:""};let regs=[],params=[],reforms={},prac=[],proj=[],descs=[],hidden={},bad=[];
+const status=v=>!v?"blank":v==="-"?"dash":/^not found in document/i.test(v)?"nf":"rule";
+const TXT={blank:"No entry in the sheet yet",dash:"No threshold in the source document"};
+const name=r=>{const n=regs.filter(x=>x.state===r.state).length;return n>1?r.state+": "+r.regulation:r.state};
+const short=r=>({"mohua.csv":"MoHUA model","mumbai.csv":"Mumbai","delhi-ubbl-2016.csv":"Delhi UBBL","delhi-mpd-2047.csv":"Delhi MPD 2047"})[r.file]||r.state;
+const hid=(t,i)=>!S.all&&hidden[t]&&hidden[t].has(i);
+const R=()=>regs.filter(r=>!hid("regulation",r.file));const P=()=>params.filter(p=>!hid("parameter",p.id));
+const cell=(r,id)=>r.rows[id]||{value:""};
+function val(v,q){const s=status(v);if(s==="blank"||s==="dash")return h("p",{class:"val none"},TXT[s]);const e=h("div",{class:"val"+(s==="nf"?" none":"")});if(q){const l=v.toLowerCase(),k=q.toLowerCase();let i=0,j;while((j=l.indexOf(k,i))>=0){e.append(v.slice(i,j),h("mark",{},v.slice(j,j+k.length)));i=j+k.length}e.append(v.slice(i))}else e.append(v);return e}
+function meta(c){const m=[];if(c.effective_date)m.push("In force from "+c.effective_date);if(c.last_verified)m.push("Last checked "+c.last_verified);const e=h("p",{class:"small mute"},m.join(" · "));if(/^https?:\/\//i.test(c.source_link||""))e.append(m.length?" · ":"",h("a",{href:c.source_link,target:"_blank",rel:"noopener"},"Source"));return e.childNodes.length?e:null}
+function go(o){Object.assign(S,o);if(o.param&&hid("parameter",o.param))S.all=true;const H={overview:"overview",compare:"compare/"+S.param,state:"state/"+S.reg+(S.reg2?"/"+S.reg2:""),search:"search",projects:"projects/"+encodeURIComponent(S.proj)}[S.view];if(location.hash.slice(1)!==H)history.pushState(null,"","#"+H);draw();if(o.view)scrollTo(0,0)}
+function fromHash(){const[v,a,b]=location.hash.slice(1).split("/").map(decodeURIComponent);if(!v)S.view="overview";if(["overview","projects","compare","state","search"].includes(v)){S.view=v;if(v==="projects"&&a)S.proj=a;if(v==="compare"&&params.some(p=>p.id===a)){S.param=a;if(hid("parameter",a))S.all=true}if(v==="state"&&regs.some(r=>r.file===a)){S.reg=a;S.reg2=regs.some(r=>r.file===b)?b:"";if(hid("regulation",a)||(S.reg2&&hid("regulation",S.reg2)))S.all=true}}}
+const tip=(e,b,t)=>{const T=$("#tip");T.replaceChildren(h("b",{},b),t||"");T.hidden=false;const r=e.currentTarget.getBoundingClientRect(),x=e.clientX||r.left+40,y=e.clientY||r.bottom;T.style.left=Math.max(8,Math.min(x+14,innerWidth-T.offsetWidth-8))+"px";T.style.top=Math.max(8,Math.min(y+16,innerHeight-T.offsetHeight-8))+"px"};
+const untip=()=>$("#tip").hidden=true;const tips=(b,t)=>({onpointermove:e=>tip(e,b,t),onpointerleave:untip,onfocus:e=>tip(e,b,t),onblur:untip});
+const hiddenBox=()=>(hidden.parameter||hidden.regulation)?h("label",{class:"check"},h("input",{type:"checkbox",id:"all",checked:S.all,onchange:e=>{S.all=e.target.checked;draw()}}),"Include items hidden in the Excel sheet"):null;
+function pick(id,label,v,opts,fn,cls){return h("label",{class:"f "+(cls||"")},label,h("select",{id,onchange:e=>fn(e.target.value)},opts.map(o=>o.g?h("optgroup",{label:o.g},o.o.map(x=>h("option",{value:x[0],selected:x[0]===v},x[1]))):h("option",{value:o[0],selected:o[0]===v},o[1]))))}
+const secs=()=>[...new Set(P().map(p=>p.section))];const pOpts=()=>secs().map(s=>({g:s,o:P().filter(p=>p.section===s).map(p=>[p.id,p.name])}));
+const fmt=n=>n.toLocaleString("en-IN",{maximumFractionDigits:2});
+const isNat=r=>/national/i.test(r.state),num=v=>v!==""&&isFinite(v);
+const marker=()=>pick("mk","Highlight a state",S.mark,[["","None"],...R().map(r=>[r.file,name(r)])],v=>{S.mark=v;draw()});
+const rules=id=>h("button",{class:"link small",onclick:()=>go({view:"compare",param:id})},"Read the full rules");
+const byFile=f=>regs.find(r=>r.file===f);
+function overview(){const qs=[...new Set(prac.map(x=>x.question))];
+const o=[h("div",{class:"bar"},marker())];
+if(!qs.length)return[h("div",{class:"msg"},"practices.csv was not found in the data folder, so there is nothing to show here yet.")];
+const N=new Set(prac.map(x=>byFile(x.file)).filter(r=>r&&!isNat(r)).map(r=>r.file)).size;
+o.push(h("p",{class:"lead"},`How ${N} state and city regulations handle the main questions, most common approach first. Common does not always mean best.`));
+o.push(h("div",{class:"two"},qs.map(q=>{const L=prac.filter(x=>x.question===q&&byFile(x.file)&&x.answer),st=L.filter(x=>!isNat(byFile(x.file))),nat=L.find(x=>isNat(byFile(x.file))),g={};st.forEach(x=>(g[x.answer]=g[x.answer]||[]).push(byFile(x.file)));
+return h("section",{class:"card"},h("h2",{style:"margin-bottom:10px"},q),Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([a,rs])=>h("div",{class:"op"+(rs.some(r=>r.file===S.mark)?" on":"")},h("div",{class:"ot"},h("span",{},a),h("b",{},`${rs.length} of ${st.length}`)),h("div",{class:"ob"},h("i",{style:`width:${rs.length/st.length*100}%`})),h("p",{class:"small mute"},rs.flatMap((r,i)=>[i?", ":"",r.file===S.mark?h("strong",{},short(r)):short(r)])))),
+h("div",{class:"foot"},nat?h("span",{class:"small mute"},"National model: "+nat.answer):h("span"),rules(L[0].parameter_id)))})));return o}
+function mcard(m,L){const rs=L.map(x=>({x,r:byFile(x.file)})).filter(o=>o.r),st=rs.filter(o=>!isNat(o.r)),nat=rs.filter(o=>isNat(o.r)),ns=st.filter(o=>num(o.x.value)).map(o=>+o.x.value).sort((a,b)=>a-b),n=ns.length,mid=n>2?(n%2?ns[(n-1)/2]:(ns[n/2-1]+ns[n/2])/2):null,all=rs.filter(o=>num(o.x.value)).map(o=>+o.x.value),mx=Math.max(0,...all);
+const top=mx>0?[1,1.5,2,2.5,3,4,5,6,8,10].map(k=>k*10**Math.floor(Math.log10(mx))).find(k=>k>=mx*.9999):1,unit=L[0].unit==="ratio"?"":L[0].unit;
+const rank=o=>num(o.x.value)?1:/^no (far )?limit/i.test(o.x.value)?0:/^not in sheet/i.test(o.x.value)?3:2;
+st.sort((a,b)=>rank(a)-rank(b)||(rank(a)===1?b.x.value-a.x.value:0));const lim=st.filter(o=>rank(o)===0).length,mis=st.filter(o=>rank(o)===3).length;
+const row=o=>{const k=num(o.x.value),t=k?fmt(+o.x.value):rank(o)===3?"Not found yet":o.x.value;return h("div",{class:"rr"+(k?"":" tx")+(o.r.file===S.mark?" on":""),tabindex:0,"aria-label":`${name(o.r)}: ${t}. ${o.x.basis}`,...tips(k?t+(unit?" "+unit:""):t,name(o.r)+". "+o.x.basis)},h("span",{},short(o.r)),k?h("div",{class:"tr"},mid!==null?h("div",{class:"md",style:`left:${mid/top*100}%`}):null,h("div",{class:"mk"+(isNat(o.r)?" d":""),style:`left:calc(${o.x.value/top*100}% - 5px);width:10px`})):null,h("span",{class:"v"+(rank(o)===3?" none":"")},t))};
+return h("section",{class:"card"},h("h2",{},m),h("p",{class:"small mute",style:"margin-bottom:8px"},[unit?"In "+unit:"Floor area as a multiple of plot area",mid!==null?`middle value ${fmt(mid)} from ${n} figures`:"too few figures for a middle value",lim?`${lim} with no limit`:"",mis?`${mis} not found yet`:""].filter(Boolean).join("; ")+"."),
+st.map(row),nat.length?h("div",{class:"nat"},nat.map(row)):null,all.length?h("div",{class:"ax","aria-hidden":"true"},h("span"),h("div",{},h("span",{},"0"),h("span",{},fmt(top/2)),h("span",{},fmt(top))),h("span")):null,
+h("details",{},h("summary",{},"Where these figures come from"),h("table",{class:"src"},h("tbody",{},[...st,...nat].map(o=>h("tr",{},h("th",{scope:"row"},short(o.r)),h("td",{},o.x.basis+(/^interpreted/i.test(o.x.status)?" (interpreted)":""))))))),rules(L[0].parameter_id))}
+function projects(){const ps=[...new Set(proj.map(x=>x.project))];if(!ps.length)return[h("div",{class:"msg"},"projects.csv was not found in the data folder, so there is nothing to show here yet.")];
+if(!ps.includes(S.proj))S.proj=ps[0];const L=proj.filter(x=>x.project===S.proj),d=descs.find(x=>x.project===S.proj);
+return[h("div",{class:"bar"},pick("pj","Project",S.proj,ps.map(p=>[p,p]),v=>go({proj:v}),""),marker()),d?h("p",{class:"lead"},d.description):null,
+h("div",{class:"key"},h("span",{},h("i",{class:"dot"}),"State or city"),h("span",{},h("i",{class:"dot d"}),"National model"),h("span",{},h("i",{class:"ml"}),"Middle value of states with a figure")),
+h("div",{class:"two"},[...new Set(L.map(x=>x.measure))].map(m=>mcard(m,L.filter(x=>x.measure===m))))]}
+function compare(){const p=P().find(x=>x.id===S.param)||P()[0];if(!p)return[];S.param=p.id;const L=P(),i=L.indexOf(p),rs=R().filter(r=>!S.state||r.state===S.state);
+const rf=reforms[p.id];return[h("div",{class:"bar"},pick("p","Parameter",p.id,pOpts(),v=>go({param:v}),"grow"),pick("s","State",S.state,[["","All states"],...[...new Set(R().map(r=>r.state))].map(s=>[s,s])],v=>{S.state=v;draw()}),hiddenBox()),
+h("h2",{},p.name),h("p",{class:"mute",style:"margin-bottom:14px"},p.section),
+rf&&(rf.suggestive_reform||rf.justification)?h("section",{class:"card reform"},h("div",{class:"two",style:"margin:0"},h("div",{},h("h3",{},"Suggested reform"),val(rf.suggestive_reform)),h("div",{},h("h3",{},"Justification"),val(rf.justification)))):null,
+h("div",{class:"grid"},rs.map(r=>{const c=cell(r,p.id);return h("article",{class:"card"},h("h3",{},h("button",{class:"link",onclick:()=>go({view:"state",reg:r.file,reg2:""})},short(r))),h("p",{class:"small mute"},r.regulation),val(c.value),meta(c))})),
+h("div",{class:"bar",style:"margin-top:20px;justify-content:space-between"},i>0?h("button",{class:"link",onclick:()=>go({view:"compare",param:L[i-1].id})},"Previous: "+L[i-1].name):h("span"),i<L.length-1?h("button",{class:"link",onclick:()=>go({view:"compare",param:L[i+1].id})},"Next: "+L[i+1].name):null)]}
+function stateV(){const rs=R(),a=rs.find(r=>r.file===S.reg)||rs[0];if(!a)return[];S.reg=a.file;const b=rs.find(r=>r.file===S.reg2&&r!==a);if(!b)S.reg2="";const O=rs.map(r=>[r.file,name(r)]);
+return[h("div",{class:"bar"},pick("a","Regulation",a.file,O,v=>go({reg:v}),"grow"),pick("b","Compare with",S.reg2,[["","Nothing"],...O.filter(x=>x[0]!==a.file)],v=>go({reg2:v}),"grow"),hiddenBox()),
+secs().map(s=>h("section",{class:"card"},h("h2",{style:"margin-bottom:10px"},s),b?h("div",{class:"pr p2"},h("span"),h("h3",{},short(a)),h("h3",{},short(b))):null,P().filter(p=>p.section===s).map(p=>h("div",{class:"pr"+(b?" p2":"")},h("button",{class:"link",onclick:()=>go({view:"compare",param:p.id})},p.name),[a,b].filter(Boolean).map(r=>{const c=cell(r,p.id);return h("div",{},val(c.value),meta(c))})))))]}
+function results(){const q=S.q.trim();if(q.length<2)return[h("p",{class:"mute"},"Type at least two letters, for example “TOD” or “setback”.")];const L=[];R().forEach(r=>P().forEach(p=>{const v=cell(r,p.id).value;if((v+" "+p.name).toLowerCase().includes(q.toLowerCase())&&status(v)==="rule")L.push([r,p,v])}));
+return[h("p",{class:"mute",role:"status",style:"margin-bottom:14px"},L.length?`${L.length} ${L.length===1?"entry":"entries"} found`:"Nothing found. Try a shorter word."),h("div",{class:"grid"},L.map(([r,p,v])=>h("article",{class:"card"},h("h3",{},h("button",{class:"link",onclick:()=>go({view:"compare",param:p.id})},p.name)),h("p",{class:"small mute"},name(r)),val(v,q))))]}
+function search(){const box=h("div",{},results());return[h("div",{class:"bar"},h("label",{class:"f grow"},"Search all rules",h("input",{type:"search",id:"q",value:S.q,oninput:e=>{S.q=e.target.value;box.replaceChildren(...results())}})),hiddenBox()),box]}
+function draw(){untip();const f=document.activeElement&&document.activeElement.id;$("#nav").replaceChildren(...[["overview","Common practice"],["projects","Typical projects"],["compare","Compare states"],["state","State profile"],["search","Search"]].map(([k,t])=>h("button",{"aria-current":S.view===k?"page":null,onclick:()=>go({view:k})},t)));
+$("#sub").textContent="What states allow today, to inform the drafting of new rules";
+$("#app").replaceChildren(...[bad.length?h("div",{class:"msg"},"Could not load: "+bad.join(", ")+". Check that the file name in regulations.csv matches the file in the data folder exactly."):null,...({overview,projects,compare,state:stateV,search}[S.view]()).flat(3)].filter(Boolean));if(f&&document.getElementById(f))document.getElementById(f).focus()}
+(async()=>{try{const L=await get("regulations.csv");const seen={};(await Promise.all(L.map(async r=>{try{r.list=await get(r.file);return r}catch(e){bad.push(r.file);return null}}))).filter(Boolean).forEach(r=>{r.rows={};r.list.forEach(x=>{const id=x.parameter_id;if(!id)return;r.rows[id]=x;if(!seen[id]){seen[id]=1;params.push({id,name:x.parameter,section:x.section})}});regs.push(r)});
+const[rf,hd,pc,pj,ds]=await Promise.all(["reforms.csv","hidden.csv","practices.csv","projects.csv","project-descriptions.csv"].map(n=>get(n,true)));rf.forEach(x=>reforms[x.parameter_id]=x);prac=pc;proj=pj;descs=ds;hd.forEach(x=>(hidden[x.type]=hidden[x.type]||new Set).add(x.id));
+addEventListener("popstate",()=>{fromHash();draw()});fromHash();draw()}catch(e){$("#sub").textContent="";$("#app").replaceChildren(h("div",{class:"msg"},location.protocol==="file:"?"This page needs to be on a website to read its data files. Upload it to GitHub and open the GitHub Pages link; double-clicking the file will not work.":"The data could not be loaded. Check that data/regulations.csv is in the repo, next to index.html."))}})();
+</script></body></html>
