@@ -1,0 +1,127 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential
+2. Commercial
+3. Traffic and Transportation
+4. Industrial
+5. Public-Semi-Public / Institutional (PSP)
+6. Agriculture, Recreational and Allied Use
+7. Waterbody Use
+Outside Master Plan: purely residential, purely commercial, notified industrial areas, agriculture areas, waterbodies, restricted use
+[Table 10, p. 25–26]
+Note: the zoning definition also lists public utility and eco-sensitive areas [Byelaw 2(132), p. 10]",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"Negative-list approach: all activities, including mixed use, are permitted in any zone without CLU unless listed as prohibited; charges may be levied for secondary activities.
+1. Residential: Orange/Red category industries; funeral homes, mortuaries, burial/cremation grounds (except designated areas); freight complexes, truck terminals, warehouses, heavy-vehicle workshops, large-scale cold storage.
+2. Commercial: Orange/Red industries; laboratories handling contagious or hazardous biological agents; cremation and burial grounds.
+3. Transportation: Orange/Red industries, except listed transport and incidental uses.
+4. Industrial: no negative list; governed by own norms.
+5. PSP: Orange/Red industries; poultry and dairy farms, cremation/burial grounds (unless demarcated for public utility); freight complexes, truck terminals, workshops, scrap yards, heavy goods and wholesale markets.
+6. Agriculture/Recreational: Orange/Red industries.
+7. Waterbody: permanent structures except kiosks, cafeteria, toilets and public utilities.
+[Byelaw 22(A) and Table 10, p. 25–26]",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","No numeric caps found.
+Prohibited (no size limit stated):
+• Orange / Red category industries
+• Warehouses, truck terminals, large-scale cold storage
+[Table 10, p. 25]",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","No numeric caps found.
+Prohibited (no size limit stated):
+• Orange / Red category industries
+• Laboratories handling hazardous biological agents
+[Table 10, p. 25]",,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","No numeric caps; no negative list. Industrial areas governed by their own norms.
+[Table 10, p. 25]",,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","No numeric caps found.
+Prohibited (no size limit stated):
+• Orange / Red category industries
+• Freight complexes, truck terminals, workshops, scrap yards, wholesale markets
+[Table 10, p. 26]",,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","No numeric caps found.
+Prohibited:
+• Orange / Red category industries, except listed transport, parking, storage and utility uses
+[Table 10, p. 25]",,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","No numeric caps found.
+Prohibited:
+• Agriculture / recreational: Orange / Red category industries
+• Waterbody: permanent structures except kiosks, cafeteria, toilets, public utilities
+[Table 10, p. 26]",,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1. Mixed use is lawful in any zone without CLU, unless the activity is prohibited. No minimum or maximum % mix or road-width condition found. [Byelaw 22(A)(3), p. 25]
+2. Residential, educational, institutional, assembly and commercial uses may be mixed with each other in a building.
+3. Industry in a building: White category with residential or assembly; White/Green with commercial; educational and institutional rows say No, but the industrial row says Yes (Table 11 is inconsistent; to be confirmed).
+4. Storage may be mixed only with industrial. [Table 11, p. 27]
+5. Self-certification for mixed-use buildings up to 15 m height and 5,000 sq.m built-up area. [Table 1, p. 11]",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),"3.0 for all plots, irrespective of plot area or building use. No separate TOD value.
+[Byelaw 29(1), p. 45]",,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"• Purchasable FAR: no upper cap, on payment of charges notified by the Competent Authority. Rate not stated in document. [Byelaw 29(6), p. 46]
+• Green building incentive over base FAR: 5% (LEED Silver / GRIHA 3-Star), 10% (Gold / 4-Star), 15% (Platinum / 5-Star), or equivalent ECSBC level. [Byelaw 29(5), p. 45]",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,"Not found in document (no TDR provision).
+Related: FAR of land surrendered for road widening may be used on the remaining plot, calculated on base FAR. [Byelaw 27(4), p. 44]",,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"No upper cap for any plot or building use. FAR above base is purchasable, subject to environmental clearance, zoning and Master Plan land-use regulations, heritage/protected-area restrictions and payment of charges.
+[Byelaw 29(6), p. 46]",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,"Available
+• Mandatory parking (parking in excess is counted) [Byelaw 29(3)–(4), p. 45]
+• Service floor of 2.1–2.2 m height in high-rise [Byelaw 2(107), p. 9]
+• ICT room in high-rise complexes [Byelaw 25, p. 43]
+Mezzanine floors are counted. [Byelaw 23(12), p. 32]",,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),"Not found in document (no TOD-specific provisions). Base FAR of 3.0 applies to all plots.
+[Byelaw 29(1), p. 45]",,,
+ROW-1,Road Width (ROW),Permissible FAR,"FAR is not linked to road width. Base 3.0 for all plots; no upper cap with purchasable FAR.
+[Byelaw 29(1) and 29(6), p. 45–46]",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),"3.7 m minimum means of access for every building or plot; no separate value for group housing. Where a Master / Zonal / Development Plan is notified, its provisions apply.
+[Byelaw 27(1), p. 44]",,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"3.7 m minimum means of access for every building or plot, subject to any notified plan. No use-wise road widths. [Byelaw 27(1), p. 44]
+Multi-level parking: 9 m road (built-up area) / 12 m (non-built-up area). [Byelaw 31(4)(b), p. 47]",,,
+ROW-4,Road Width (ROW),Building Height,"Height is not linked to road width. No maximum height restriction in any land use zone.
+[Byelaw 30(1), p. 46]",,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Min. means of access: 3.7 m
+• Roads below 3.7 m: owners on both sides surrender land equally from the centre line
+• NH / SH / expressway access: NOC required
+[Byelaw 27, p. 44]
+• No road-width slabs for FAR or height",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),Not found in document (no TOD-specific provisions).,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"No general plot size range or minimum plot size found.
+Thresholds for specific provisions:
+• Rainwater harvesting: plots of 100 sq m and above [Byelaw 24, p. 43]
+• One basement in individual residential / small commercial: min. 100 sq m [Byelaw 23(13)(b), p. 32]",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),Not found in document (no minimum plot size for group housing).,,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Multi-level parking: 1,000; 750 in built-up area. [Byelaw 31(4)(a), p. 47]
+No minimum plot size found for other uses.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),Not found in document (no minimum plot size for TOD or high-rise).,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Side: on one side only. 3.7 m for buildings up to 15 m height, plus 0.3 m for every additional 3 m of height; maximum 9 m.
+Front and rear: no dimensions stated.
+Between blocks on one plot: 3.7 m up to 15 m height, plus 0.3 m for every additional 3 m or part; maximum 9 m.
+[Byelaw 28(1), (5) and (7), p. 44–45]",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),"Set by plot width/depth, not area. Exempt from setbacks, for building height up to 10 m:
+• Single residential: plot width or depth up to 20 m
+• Other buildings: plot width or depth up to 10 m
+[Byelaw 28(3)–(4), p. 44]",,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)","No separate high-rise table. One side setback: 3.7 m up to 15 m height, plus 0.3 m for every additional 3 m; maximum 9 m.
+[Byelaw 28(5), p. 44–45]",,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","Not found in document (no front setback dimension or relaxation).
+Related:
+• Small plots exempt from setbacks up to 10 m height [Byelaw 28(3)–(4), p. 44]
+• Podium parking: min. 3 m from plot line [Byelaw 31(5), p. 47]",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),Not found in document (no maximum percentage).,,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),Not found in document (no TOD-specific provisions).,,,
+HT-1,Building Height,Maximum permissible building height (m),"No restriction on maximum height for permissible activities in all land use zones, subject to aerodrome / air-force (CCZM), protected monument, heritage and other statutory restrictions.
+[Byelaw 30, p. 46]",,,
+HT-2,Building Height,High-rise threshold,"24 m or more, irrespective of occupancy.
+[Byelaw 2(64), p. 6]",,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",Not found in document (no minimum percentage of open space or recreational area).,,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","Not found in document for site-level open space.
+Related: interior open space for habitable rooms, min. width 3.0 m for buildings up to 15 m height; above 15 m, mechanical ventilation also mandatory. [Byelaw 23(8), p. 31]",,,
+PARK-1,Parking,Parking provision criteria,"Number of car spaces, at 15 sq.m per space:
+• Residential: per dwelling unit
+• Other uses: per sq.m of built-up area
+[Byelaw 31(2)(a), p. 46]",,,
+PARK-2,Parking,Residential,"1 car space per dwelling unit.
+[Byelaw 31(2)(a), p. 46]",,,
+PARK-3,Parking,Commercial / Mixed use,"1 car space per 100 sq.m of built-up area (commercial and mixed use).
+[Byelaw 31(2)(a), p. 46]",,,
+PARK-4,Parking,Industrial,"1 car space per 300 sq.m of built-up area (industrial and storage).
+[Byelaw 31(2)(a), p. 46]",,,
+PARK-5,Parking,Institutional / PSP,"1 car space per 100 sq.m of built-up area (institutional and educational).
+[Byelaw 31(2)(a), p. 46]",,,
+PARK-6,Parking,Transportation,Not found in document (no standard for transportation buildings).,,,
+PARK-7,Parking,Recreational / Other uses,"Assembly buildings (including recreational): 1 car space per 100 sq.m of built-up area.
+[Byelaw 31(2)(a), p. 46; Byelaw 2(12)(a), p. 2]
+Other recreational uses: not stated.",,,
