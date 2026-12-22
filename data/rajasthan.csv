@@ -1,0 +1,76 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential 
+2. Commercial 
+3. Tourism 
+4. Institutional 
+5. Mixed-use 
+ 6. Industrial 
+7. Warehouses / Godowns; 
+8. Recreational 
+9. Special-Nature 
+10. TOD (residential, commercial, industrial, government, transport,
+PSP, mixed-use)",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Mixed-use plots: Commercial component generally restricted to 50%, subject to lease conditions. 
+2.Specified dense settlements: Commercial activities restricted to ground floor on eligible roads of 9 m and above. 
+3.Marriage/party venues: Prohibited within 100 m of hospitals having at least 20 beds. 
+4.Special areas: Restrictions applicable to heritage precincts, airport zones, defence establishments and notified special roads.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Prohibited:
+• Marriage / party venues within 100 m of a 20-bed hospital",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1-Combination of residential, commercial, tourism and institutional activities permitted on plots having mixed-use lease deeds. 
+2-Commercial use permitted up to 50%.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),Built-up Area Ratio (BAR). General uses: 2.0; registered tourism hotels: 4.0; hospitals/medical institutions: 3.0; resorts/motels: 0.75; sports complexes: 0.40; fuel/EV charging stations: 0.25.,,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"Beyond standard BAR on betterment levy; no numeric cap
+General: 20% of residential reserve price (commercial 40%",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,Additional BAR may be adjusted through 75% TDR and 25% betterment levy,,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,No uniform numerical upper ceiling for most uses.Maximum BAR is determined by permissible building height and other applicable development controls.,,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),BAR 200+ 300= 500 and above (with betterment levy),,,
+ROW-1,Road Width (ROW),Permissible FAR,No uniform numerical upper ceiling for most uses. Maximum BAR is determined by permissible building height and other applicable development controls.,,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),"Plotted residential: road-width categories of 9, 12 and 18 m, linked to permissible height. Group housing and studio apartments: minimum 12 m.",,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"General warehouses: 18 m; specified hotel-housing developments: 12–18 m, depending on city category.",,,
+ROW-4,Road Width (ROW),Building Height,Multistorey buildings (above 15 m): 18 m for non-commercial plots and 24 m for commercial plots. Internal fire tender access: 6 m.,,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• ROW categories: 9 m / 12 m / 18 m and above (intermediate widths taken at lower category)
+• Multistorey: 18 m (non-commercial) / 24 m (commercial)
+• Use-wise min. roads: 12–24 m by city size",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),12-18m,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Table-1 slabs: up to 90 to above 10,000 sq m
+• Up to 90 sq m: setback-based coverage, G+2
+• Above 2,500 sq m: GC 40%; above 10,000 sq m: 35%",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"Group housing: 5,000; Studio apartments: above 750.",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),Warehouses: 500; Weighbridge: 525.,,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),"Category I: 750–10,000 m²; Category II: above 10,000 m². TOD development subject to applicable road-width and BAR provisions.",,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Front road based and rest plot
+Front: 3 m (road <18 m) to 9 m (>30 m); 1.5 m up to 90 sq m
+Rear: Plot up to 90 sq.m: Nil; above 90–167: 1.5; above 167–225: 2; above 225–750: 3; above 750–1,500: 4.5; above 1,500–2,500: 6; above 2,500: 9.
+Side: Up to 167 sq.m: Nil; above 167–225: 1.5 on one side; above 225–500: 3 on one side; above 500–750: 3 on both sides; above 750–1,500: 4.5; above 1,500–2,500: 6; above 2,500: 9.",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),Up to 90 sq m (sides and rear),,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",Front: max. of 6 m or H/4 (max. 16 m),,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Dense settlements: existing building line; nil setback where neighbours built at nil
+• Front setback reduced by land surrendered so building line stays
+• Free BAR equal to land surrendered (flyover / ROB roads)
+• Irregular plots: front line fixed as per adjoining plots",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"Residential- Up to 2,500 sq.m: maximum coverage within permissible setbacks; above 2,500–10,000 sq.m: 40%; above 10,000 sq.m: 35%.
+Commercial-up to 2,500 sq.m: setback-based; above 2,500 sq.m: 50%.",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),Max.50% of plot,,,
+HT-1,Building Height,Maximum permissible building height (m),"Plot size up to 90 sq.m: 10 m; above 90–750 sq.m: 10–12.5 m; above 750–1,000 sq.m: 10–15 m; above 1,000 sq.m: height linked to abutting road width and front setback.",,,
+HT-2,Building Height,High-rise threshold,"For plots above 1,000 sq.m: on 9 m road, 10 m height; on 12 m road, 15 m height; on roads ≥18 m, height = 1.5 × road width + front setback. Buildings above 15 m classified as multistorey buildings, excluding prescribed plinth and stilt allowances.",,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)","Non-commercial plots above 750–below 5,000 sq.m: BAR up to 3: 10%; BAR above 3–4: 12%; BAR above 4: 15%. Plots ≥5,000 sq.m: corresponding green area requirements are 15%, 18% and 20%.",,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","Minimum green area width of 4.5 m for plots ≥5,000 sq.m.",,,
+PARK-1,Parking,Parking provision criteria,"Built-up area (BAR), dwelling units
+Plotted housing: 1 ECU/115 sq.m countable built-up area. Group housing: 1 ECU/115 sq.m,minimum 1 and maximum 3 cars/unit;
+commercial complexes, restaurants and guest houses: 1 ECU/75 sq.m",,,
+PARK-2,Parking,Residential,"Independent residential plots up to 90 sq.m: 1 scooter/unit; above 90–225: 1 car/unit; above 225: 1 ECU/115 sq.m countable built-up area.
+Group housing: 1 ECU/115 sq.m, minimum 1 and maximum 3 cars/unit; 
+Visitor parking: 10%. 
+Studio apartments: 1 ECU/75 sq.m",,,
+PARK-3,Parking,Commercial / Mixed use,"Shops, commercial complexes, restaurants and guest houses: 1 ECU/75 sq.m, visitor parking 50%; Hotels/resorts: 1 ECU/75 sq.m, visitor parking 10%; multiplexes: 1 ECU/10 seats.",,,
+PARK-4,Parking,Industrial,-,,,
+PARK-5,Parking,Institutional / PSP,-,,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,"Educational, government and social institutions: 1 ECU/115 sq.m; Medical institutions: 1 ECU/75 sq.m; Banquet halls: 1 ECU/50 sq.m; Warehouses: 1 ECU/75 sq.m; industries: 
+RIICO norms.",,,

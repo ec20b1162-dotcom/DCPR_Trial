@@ -1,0 +1,64 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential (RD, RF)
+2. Commercial (C1–C3)
+3. Industrial (M1)
+4. Recreational (P1–P3)
+5. Transportation (T1–T3)
+6. Utilities (U1–U5)
+7. Government (G1–G3)
+8. Public and Semi-Public Facilities (PS1–PS3)
+9. Green Belt and Water Bodies (A1–A3)
+10. Mixed-use Zone (combination of use zones)",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,,,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1- Retail shops and offices along notified mixed-use streets. 
+2-Professional activities in plotted residential development and group housing.
+3-Specified nursing homes, clinics, guest houses, banks, fitness centres, nursery schools and other activities.
+4- Commercial activities along separately notified commercial streets.
+5-Retail shops and offices generally restricted to ground floor and permissible ground coverage. 
+6-Professional activities limited to 50% or less of applicable FAR, depending on dwelling configuration.
+7-Road width, colony category, plot size, parking, registration and conversion charges apply.
+8- Hazardous and polluting activities prohibited.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),"Residential plotted- 1.20–3.50, depending on plot area. Group housing: 2.0.",,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,,,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,,,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,,,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),,,,
+ROW-1,Road Width (ROW),Permissible FAR,,,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),High-rise group housing: generally 18 m.,,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"Mixed-use activities: 9–18 m, depending on colony category, activity and notified street.",,,
+ROW-4,Road Width (ROW),Building Height,"High-rise buildings: 18 m ROW; 7.5 m ROW in specified redevelopment areas, rehabilitation colonies, special areas and urban villages. Internal fire tender access: 6 m for buildings up to 40 m height and 9 m for buildings above 40 m.",,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),,,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),Min. 18m,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),,,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"General group housing: 3,000; Slum/JJ rehabilitation: 2,000; Redevelopment/rehabilitation areas, special areas and specified village areas: 1,670.",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Studio apartments: 2,000.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Plot size base: 
+Front: Nil (≤100 sq m) to 15 m (>10,000 sq m)
+Side / rear: Nil (≤250 sq m) to 9 m (>10,000 sq m)",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),Up to 100 sq m,,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",,,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)",,,,
+GC-1,Ground Coverage,Maximum ground coverage (%),,,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),,,,
+HT-1,Building Height,Maximum permissible building height (m),"Residential plotted development: 15 m without stilt parking; 17.5 m with stilt parking. Group housing and several commercial categories: no fixed maximum height, subject to statutory clearances.",,,
+HT-2,Building Height,High-rise threshold,-,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)","MPD-2021 provides population-based recreational space standards: Housing Area Park: 5,000 sq.m per 5,000 population; Housing Cluster Tot-lot: 125 sq.m per 250 population. TOD Policy 2026: minimum 10% of amalgamated plot area as green space.",,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)",-,,,
+PARK-1,Parking,Parking provision criteria,,,,
+PARK-2,Parking,Residential,"Plotted housing: 2 ECS for plots of 250–300 sq.m; above 300 sq.m: 1 ECS/100 sq.m built-up area. 
+Group housing: 2 ECS/100 sq.m; 
+EWS/service personnel housing: 0.5 ECS/100 sq.m.",,,
+PARK-3,Parking,Commercial / Mixed use,"Commercial: 3 ECS/100 sq.m floor area under general standards. 
+Mixed use: 2 ECS/100 sq.m.",,,
+PARK-4,Parking,Industrial,Manufacturing: 2 ECS,,,
+PARK-5,Parking,Institutional / PSP,Government: 1.8 ECS; Public/semi-public facilities: 2 ECS per 100 sq.m.,,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,-,,,

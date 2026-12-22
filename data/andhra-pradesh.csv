@@ -1,0 +1,78 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential
+2. Commercial
+3. Industrial
+4. Mixed use
+5. Recreation
+6. Transportation
+7. PSP
+8. Agriculture",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Residential: Orange/red-category industries; green industries above 1,000 sq.m; slaughterhouses; hazardous storage; mining; stone crushers; concrete batching plants; multiplexes; shopping malls; hotels/resorts; hospitals above 20 beds; warehouses; logistics hubs and data centres. 
+2.Commercial/mixed use: Polluting industries (subject to specified exceptions), animal processing, hazardous storage, mining, waste disposal, warehouses/cold storage exceeding 500 sq.m and specified heavy workshops.
+3. Industrial: General residential development prohibited except eligible ancillary worker accommodation; large assembly activities restricted in hazardous industrial zones. 
+4.Protected zones: Development subject to applicable forest, CRZ, heritage, waterbody and environmental restrictions.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Local commercial up to 500 sqm plot and 10 m height
+Prohibited:
+• Orange / red industries; green industries above 1000 sqm
+• Hospitals above 20 beds, warehousing, logistics, data centres",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Prohibited:
+• Godowns and cold storage above 500 sqm",,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"Mixed activities within the building shall be allowed duly following the building rules for the respective use including required parking areas. (G.O. 157, July 2026)",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),"Built-up controls  by height and setbacks, not by a FAR .",,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,No general statewide purchasable FAR slab identified. City Level Infrastructure Impact Fee (CLIIF) applies to prescribed developments;,,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,"Grant of TDR: (G.O. 223, 9th July 2018)
+1- 400% of land surrendered for roads and transit; 200% for water bodies
+2- Up to two extra floors, or setback relaxation
+3- TDR floors are not allowed in case of existing road width is less than 9 m.
+4-  For plot size above 100 to 200 Sq.mts one additional floor shall be allowed with TDR subject to maintaining the setbacks",,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,No single numerical maximum FAR under general building rules.,,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),-,,,
+ROW-1,Road Width (ROW),Permissible FAR,"No single numerical maximum FAR under general building rules. Effective FAR depends on the permissible building envelope, applicable Master Plan, fire safety and other statutory restrictions.",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),Generally 9 m for individual residential and non-high-rise group housing. Group housing above 100 dwelling units: 12 m.,,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"Basic educational and healthcare facilities: 9 m; commercial complexes, offices, industries, godowns and assembly halls: 12 m; larger hospitals, colleges, multiplexes and shopping malls: 18 m.",,,
+ROW-4,Road Width (ROW),Building Height,"Amendment dated 29.07.2026:
+12 m → 36 m; 18 m → 48 m; 24 m → 60 m; 30 m → no cap",,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Min. abutting road: 9 m (old areas, up to 10 m height); 9 / 12 / 18 m by use (Table 14)
+• Roads <9 m: 4.5 m from centre line to be surrendered
+• High-rise: 12 / 18 / 24 / 30 m by height (Table 18, G.O. 161, 2026)
+• Row / cluster housing internal roads: 9 m",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),-,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Table-17 slabs: <50 to >1,500 sq m (G.O. 161, 2026)
+• Row housing plots: 50–125 sq m; cluster housing: 25 sq m
+• High-rise: min. 1,500 sq m",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"Group Development Scheme: 4,000. High-rise buildings: minimum plot area reduced from 2,000 to 1,500, vide amendment dated 29.07.2026.",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Cinema/convention/marriage hall: 2,000; Multiplex: 3,000; Office buildings: 500; Nursing homes: 300; High school: 6,000; Junior college: 4,000; Degree college: 6,000; Technical educational institution: 10,000; Multistorey car parking: 1,000.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),"No Separate building regulations- 24 m height building on > 1,500,sqm plot abutting 12 m road",,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","(G.O. 161, July 2026)
+Setback ranges in low to mid:  from 1- 7m b/t plot size <50sqm to >1500 sqm (upto 24m height)
+For High rise: (>24m height) setback ranges b/t 8-16 m all side.",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),-,,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",High-rise buildings: all-round setbacks of 8–16 m under,,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Setbacks left after road-widening portion; front towards wider road
+• Front setback cannot be transferred to other sides
+• TDR: front setback relaxed to 1.5 m (roads ≤18 m) / 3 m (>18 m), up to 18 m height
+• Collective road widening: height of widened road allowed",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"No general fixed ground coverage percentage. Determined by plot area, mandatory setbacks, road width and permissible building height.",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),No fixed percentage,,,
+HT-1,Building Height,Maximum permissible building height (m),"As per amendment dated 29.07.2026: Plot below 50 sq.m: 7 m; 50–300 sq.m: 10 m; 300–500 sq.m: 7–12 m; 500–1,000 sq.m: 12–15 m; 1,000–1,500 sq.m: 12–18 m; above 1,500 sq.m: specified building configurations up to 24 m. High-rise buildings may exceed 120 m.",,,
+HT-2,Building Height,High-rise threshold,High-rise threshold amended to above 18 m in January 2025.,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",Non-high-rise residential/institutional/industrial plots above 750 sq.m: 5% organised open space under original rules. Row housing: 10%; Group Development Schemes: 10%; high-rise development: 10% of site area. Cluster housing: minimum 36 sq.m common open space with minimum width of 6 m.,,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","High-rise recreational open space to be provided in addition to mandatory setbacks, with minimum width of 4.5 m and minimum individual pocket of 50 sq.m. Peripheral green strip of 2 m.",,,
+PARK-1,Parking,Parking provision criteria,"% of built-up area
+20% of total built-up area.
+municipal bodies/other authorities  60%/50%; IT complexes/malls above 4,000 sq.m: 50%/40%; offices, hotels, restaurants and commercial high-rise buildings: 30%/25% of built-up area.",,,
+PARK-2,Parking,Residential,Residential apartment complexes: 20% of total built-up area.,,,
+PARK-3,Parking,Commercial / Mixed use,"Municipal corporations/higher-grade municipalities and other authorities respectively: 
+Multiplexes: 60%/50%; 
+IT complexes and malls above 4,000 sq.m: 50%/40%; 
+Business buildings, offices, hotels, restaurants and commercial high-rise buildings: 30%/25% of built-up area.",,,
+PARK-4,Parking,Industrial,-,,,
+PARK-5,Parking,Institutional / PSP,-,,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,"Educational, institutional, industrial, hospitals and warehouses: 20% of total built-up area.",,,

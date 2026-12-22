@@ -1,0 +1,89 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Core Walled City (CW)
+2. Gamtal (GM)
+3. Gamtal Extension (GME)
+4. Residential Zone (R1–R4)
+5. Residential Renewal (R5)
+6. Residential Affordable Housing (RAH)
+7. Restricted Zone (RZ)
+8. Commercial Zone (C1–C5)
+9. Industrial Zone (IZ1–IZ7)
+10. Knowledge and Institutional Zone (KZ1–KZ2)
+11. Public Purpose Zone (PPZ1–PPZ2)
+12. Recreation Zone (REZ)
+13. Parks, Gardens and Open Spaces (PGO)
+14. Agricultural Zone (AG1–AG4)
+15. Logistics Zone (L)
+16. Special Planned Development Zone (SPD1–SPD5), including Smart City and Transit-Oriented Zone
+17. Closed Textile Mill Zone (CZ)
+18. Forest Zone (FZ)
+19. Special Zone (SZ1–SZ6)
+20. Vacant Land (VL)",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Residential: Hazardous and obnoxious industries, heavy manufacturing and incompatible storage restricted. 2.Commercial activities regulated by road width and use classification. 3.Industrial: Residential development restricted to specified industrial zones and permissible proportions. 
+4.Agriculture: Urban development restricted to specifically permitted uses. 5.Forest/recreation: Incompatible construction and industrial activities restricted.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Housing up to 20% of FSI in small units (66 sqm)",,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Housing up to 20% and commercial up to 10% of FSI",,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Truck, bus and goods terminals on roads of 30 m and above",,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1- Residential, commercial, educational, institutional, hospitality and compatible recreational activities are permitted in designated zones as per the permissible-use. 
+2- Permissibility depends on notified land-use zone, approach road width and activity classification.
+3- For specified pottery/ceramic industries in Thangadh, minimum road width is 9 m, with 30–35% land kept open for loading, unloading and storage.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),Residential R1: 1.8; Residential R2: 1.2; Residential R3: 0.75; Commercial C1: 1.8; Gamtal: 2.0.,,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,Generally chargeable at 40% of Jantri rate. Additional FSI permitted along identified major roads.,,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,Tradable Development Rights for heritage conservation and other notified schemes.,,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,R1/C1: 2.7; R2/R3: 2.5. Within eligible 200 m belts along roads of 36–45 m: 3.6; roads of 45 m and above: 4.0. Separate TOD/CBD provisions apply,,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),-,,,
+ROW-1,Road Width (ROW),Permissible FAR,"Below 9 m- 2.7 (along with activity & height)
+9 m to below 36 m- 2.7
+36 m to below 45 m-3.6
+45 m and above- 4",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),"Individual dwellings: roads below 9 m permitted. Apartments (Dwelling-3): generally 9 m, with exceptions for specified authorities and core areas.",,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"9 m: basic commercial and educational uses; 12 m: additional public/institutional uses; 18 m: wider range of commercial, hospitality and institutional uses; 24–30 m: larger commercial and entertainment establishments.",,,
+ROW-4,Road Width (ROW),Building Height,9–12 m → 16.5 m; 12–18 → 30 m; 18–36 → 45 m (70 m in high-density zones); 36+ → 70 m,,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Internal roads: 3–12 m residential / 4.5–18 m non-residential, by road length
+• Height / margin slabs: <9, 9–12, 12–18, 18–40, ≥40 m
+• Higher FSI belts along 36–45 m and ≥45 m roads",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),-,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• General min. building unit: 18 sq m (min. side 3 m)
+• Dwelling: 100 sq m; Mercantile-1: 250; Industrial-1: 350
+• Margin slabs: ≤150 to >750 sq m
+• Sub-divided plot: min. side 9 m",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"No separate uniform minimum plot size specified. subject to building category, margins and applicable development controls.",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Mercantile-2: 500; Institutional: 750; Hospitality: 1,000; Assembly: 1,500; Fuel/EV station without service station: 500; with service station: 500–2,000, depending on authority category.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),No uniform TOD-specific minimum identified,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Front road based and rest plot
+Front: by road width-Up to 9 m: 2.5; above 9–15 m: 3; above 15–below 18 m: 4.5; 18–below 30 m: 6; 30–below 45 m: 7.5; ≥45 m: 9. Height-based margin applies wherever higher
+Rear: Individual residential plots up to 25 sq.m: Nil; above 150–300 sq.m: 2; above 300 sq.m: 3.
+Side- Above 150–300 sq.m: 1.5 on one side; above 300–500 sq.m: 2 on both sides; above 500 sq.m: 3 on both sides. For other applicable buildings, height-based margins of 3–8 m.",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),-,,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",Road side 7.5–9.0 m; others 6.0–8.0 m,,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Nil road-side margin for plots of 25 sq m on roads up to 7.5 m
+• Road widening: FSI on original plot area for surrendered land
+• Margins may be relaxed for units affected by road widening (Reg. 2.14)
+• Parking allowed in road-side margin",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"Ahmedabad Core Walled City: Up to 500 sq.m: 100%; above 500–1,500 sq.m: 75%; above 1,500 sq.m: 65%.",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),No uniform fixed percentage identified; setback-based,,,
+HT-1,Building Height,Maximum permissible building height (m),Road below 9 m: 10 m height; 9–12 m: 16.5 m; 12–18 m: 30 m; 18–30 m: 45 m; ≥30 m: 70 m.,,,
+HT-2,Building Height,High-rise threshold,"In designated high-density areas, 70 m height may be permitted on roads ≥18 m.",,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)","10% of plot area for general development; 8% in Core Walled City and Gamtal areas. Religious, educational, institutional and assembly uses: 20% as prescribed in the common plot table. Industrial plots: up to 5,000 sq.m: Nil; above 5,000–below 20,000 sq.m: 8%; ≥20,000 sq.m: 1,600 sq.m + 5% of excess area.",,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","Common plot generally mandatory for plots ≥2,000 sq.m. For smaller plots with buildings above 25 m height: 10% or 200 sq.m, whichever is greater. Minimum common plot area: 200 sq.m; minimum dimension: 10 m (8 m for affordable housing).",,,
+PARK-1,Parking,Parking provision criteria,"% of utilised FSI
+20% of utilised FSI in Group Housing
+30 / 40 / 50% of utilised FSI by plot size in commercial area",,,
+PARK-2,Parking,Residential,"Individual dwellings: 1 car space for above 100–300 sq.m plinth area; additional car space for every subsequent 100 sq.m or part thereof. 
+Affordable Apartments: Dwelling <66sqm: 10% of utilised FSI area, >66sqm: 20% of Utilised FSI
+Visitor parking: 10% of required parking",,,
+PARK-3,Parking,Commercial / Mixed use,"Parking as percentage of utilised FSI area: plot up to 750 sq.m: 30%; above 750–2,000 sq.m: 40%; above 2,000 sq.m: 50%. 
+TOD (Business Mercantile-1): 35% of total utilised FSI, 20% Visitor parking
+Visitor parking: 10% of required parking",,,
+PARK-4,Parking,Industrial,Industrial/storage: 10%,,,
+PARK-5,Parking,Institutional / PSP,"Institutional: 50%; Primary schools: 25%; secondary schools/colleges: 40% of utilised FSI area. 
+Visitor parking: Institutional 20% of required parking.",,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,-,,,

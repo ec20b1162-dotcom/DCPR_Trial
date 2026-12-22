@@ -1,0 +1,91 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential
+2. Commercial
+3. Industrial
+4. Recreational
+5. Transportation
+6. Utility
+7. Government
+8. PSP
+9. Agriculture
+10. Water Body",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"Introduces a negative-list approach for residential and commercial activities. Prohibited industries include specified polluting chemical industries, cement manufacturing, stone quarrying and hazardous industrial processes.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Co-working up to 10% FAR; worker housing +15% FAR
+Prohibited:
+• City-wide negative list of industries (Annexure 7)",,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Staff / passenger accommodation 15–30% of FAR",,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"• Commercial use on residential plots abutting roads of 30 m ROW and above, on ground or first lower floor, on payment of charges.
+• Plot-level mixing under TOD/HDC: TOD requires ≥65% FAR for DUs below 60 sq.m and ≥10% for local commercial and facilities.
+• Mixed-use streets: ground floor only, within permissible ground coverage; minimum ROW 18 m (A–D colonies), 13.5 m (E–H), 9 m in rehabilitation colonies.
+• Commercial streets: 100% of FAR; not permitted in A/B colonies; 24 m ROW in regular plotted areas.
+• Professional activity: up to 50% of FAR (one floor only for single-DU plots).
+• Other activities: 24 m ROW and 200 sq.m plot in A/B colonies, lower thresholds elsewhere.
+• Parking 2 ECS/100 sq.m of non-residential area; registration, licences and charges apply.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),"Residential plotted development: generally 1.20–3.50, depending on plot area. Group housing: 2.0. 
+Regeneration of Unauthorised Colonies- 3.5",,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"1- TOD: 400 to 500 on additional FAR charges, 20% of circle rate 
+2- Base TOD charges₹10,000/sq. m, as prescribed; Additional FAR charges- Payable over and above TOD charges",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,"TDR introduced as an enabling provision for heritage conservation, Walled City regeneration and in-situ slum rehabilitation, road improvements and public infrastructure",,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"Residential:
+Plotted: 350
+GH/AHRC: 200
+Commercial: 200 (Community/district centre)
+TOD: 500 
+Under TOD Policy 2026: up to 5.0, for eligible plots of at least 2,000 sq. m. with 18 m road access.",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Not Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),400+100= 500 (Max.),,,
+ROW-1,Road Width (ROW),Permissible FAR,"Under TOD Policy 2026: up to 5.0, for eligible plots of at least 2,000 sq. m. with 18 m road access.",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),"Group housing: 18 m (Lal Dora: 12 m). ARHC, studio apartments, hostels and guest houses: 12 m. State Bhawan and Foreign Mission: 18 m. Local facilities preferably on 12 m roads.",,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"CSC: 12 m; LSC, service market, informal bazaar: 18 m; CC: 24 m; DC: 30 m; hotels and hospitals: 18 m (higher FAR on 24/30 m); budget hotels: 12 m; motels: 30 m; schools: 18 m; industrial plots: 9–30 m by plot size; new industrial estates: 30 m approach. Mixed use: 18/13.5/9 m by colony category; commercial streets: 24 m; unnotified roads of 30 m and above for commercial use.",,,
+ROW-4,Road Width (ROW),Building Height,18 m for general high-rise development;,,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Road hierarchy: local streets <12 m; collector 12–30 m; sub-arterial 30–45 m; arterial ≥45 m; NH ≥60 m (90 m preferred)
+• TOD plots: min. 18 m road",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),Min. 18m,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Plotted housing: min. 32 sq m
+• FAR / GC slabs: up to 50 to above 3,750 sq m
+• Sub-division not permitted; amalgamation up to 64 sq m",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"Group housing: 3,000 (Lal Dora/Extended Lal Dora: 2,000). ARHC and studio apartments: 2,000. TOD plot: 2,000; HDC final plot: 4,000 (from 8,000 original); residential regeneration: 3,000; UC regeneration and ISR: 2,000.",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"CSC: 1,000; LSC: 3,000; service market/informal bazaar: 1,000; CC: 2 ha; DC: 10 ha; service apartment: 2,000; guest house: 500; State Bhawan: 1,000; warehousing scheme and integrated industrial park: 20,000; data centre: 1,000; schools: 2,000–4,000; early learning centre: 500; regeneration (commercial, industrial, PSP): 1,000; LDA plots: 10,000; land pooling scheme: 20 ha.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),"TOD (as per TOD policies): Min 2000sq.m
+Revised (TOD): 2,000 sq.m (earlier policy: 1 hectare)",,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Plot size base: 
+Front: up to 100 sq.m: Nil; above 100–500: 3; above 500–2,000: 6; above 2,000–10,000: 9; above 10,000: 15. 
+Rear: up to 250 sq.m: Nil; above 250–2,000: 3; above 2,000–10,000: 6; above 10,000
+Side: up to 250 sq.m: Nil; above 250–500: 3 on one side; above 500–2,000: 3 on both sides; above 2,000–10,000: 6 on both sides; above 10,000: 9 on both sides.",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),Up to 100 sq m,,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)","TOD: 9/6/6 m (2,000–10,000 sq m); 15/12/12 m above",,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Front setback nil up to 100 sq m (plotted) / 60 sq m (others)
+• Setbacks of lower category allowed if GC not achieved; DDA may relax
+• Road widening: full plot FAR on remaining plot; FAR benefit in TOD
+• Active frontage (arcades, shop fronts) in TOD / mixed use",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"Residential plotted: 1.Up to 100 sq.m: 90%; above 100–750 sq.m: 75%; above 750 sq.m: 50%, subject to MPD provisions.
+Group housing: 40% for group housing, ARHC, studio apartments and hostels;",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),Max. 40% of plot,,,
+HT-1,Building Height,Maximum permissible building height (m),"Residential plotted: 15 m (G+3) without stilt; 17.5 m (stilt + 4 floors) with stilt parking. Group housing, ARHC, CC/DC, hotels, hospitals and warehousing: no restriction (NR), subject to statutory clearances. Guest house/dharamshala: 15 m; Foreign Mission: 18 m; Asaf Ali Road: 20 m; schools up to Class VI: 18 m; LDA: 10–18 m.",,,
+HT-2,Building Height,High-rise threshold,"Tall buildings, defined in the Plan as structures having more than 100 floors, are encouraged as landmark developments along mass-transit corridors and in major commercial/mixed-use centres.",,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)","Population-linked standards (Table 5.2): tot-lot 125 sq.m (40 per 10,000 population); housing-area park and playground 5,000 sq.m (2 each per 10,000); neighbourhood park 1 ha per 10,000; community park 3.5 ha per 1 lakh; district park 25 ha per 5 lakh; city park 40 ha per 10 lakh. Plot-level: TOD 10%; HDC 15%; UC regeneration and ISR 10% as a single plot; LDA residential 50% green with 30% tree canopy.",,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","Community, district and city parks: 20–30% dense plantation, with permanent built-up limited to 0.5–1%. Minimum 10 m buffer along drains and water bodies above 1 ha. Land pooling: 35% (DDA share) of the scheme for recreational, PSP, roads and saleable component; new industrial areas: 5–8% recreational.",,,
+PARK-1,Parking,Parking provision criteria,"Plot less than 300sqm- Plot basis
+Above 300sqm- FAR basis
+Group Housing- Carpet area
+
+Plotted: 1 ECS (up to 250 sq.m); 2 ECS (250–300 sq.m); 1 ECS/100 sq.m FAR area above 300 sq.m. Group housing (per DU, carpet area): EWS/CSP 0.5; 40–100 sq.m: 1.0; 100–200 sq.m: 2.0; above 200 sq.m: 2.0 + 1.0/100 sq.m.",,,
+PARK-2,Parking,Residential,"Plotted: 1 ECS (up to 250 sq.m); 2 ECS (250–300 sq.m); 1 ECS/100 sq.m FAR area above 300 sq.m. Group housing (per DU, carpet area): EWS/CSP 0.5; 40–100 sq.m: 1.0; 100–200 sq.m: 2.0; above 200 sq.m: 2.0 + 1.0/100 sq.m. 
+Studio apartments and State Bhawan: 1 ECS/100 sq.m; ARHC and hostels: 0.5 ECS/100 sq.m.",,,
+PARK-3,Parking,Commercial / Mixed use,"CSC/LSC/service market: 2 ECS; CC, DC and Connaught Place: 3 ECS; Hotels: 3 ECS; budget hotels: 1.33 ECS; 
+Warehousing: 1 ECS (common parking for plots up to 300 sq.m), all per 100 sq.m FAR area. 
+Mixed use: 2 ECS/100 sq.m of non-residential area, with no relaxation.",,,
+PARK-4,Parking,Industrial,Industry: 2 ECS;,,,
+PARK-5,Parking,Institutional / PSP,"Government offices: 1 ECS; Hospitals: 3 ECS (government hospitals 1 ECS); 
+Schools: 1.33–2 ECS; 
+Banquet halls: 6 ECS, per 100 sq.m FAR area.",,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,"TOD: 1 ECS/100 sq.m FAR area, 30% as public parking for schemes above 1 ha; 
+HDC: 2 ECS (warehousing 1 ECS); UC regeneration 
+ISR rehabilitation: 1 ECS.",,,

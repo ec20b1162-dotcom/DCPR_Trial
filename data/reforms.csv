@@ -1,0 +1,104 @@
+﻿parameter_id,section,parameter,suggestive_reform,justification
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential, 2. Commercial, 3. Industrial, 4. Mixed use, 5. Recreation, 6. Transportation, 7. PSP, 8. Agriculture) 
+
+ ""Special Zone"" category could be additional (to cover TOD / transit zones, SEZ, defence, heritage, natural / eco-sensitive and other notified areas).","Major categories can be adopted from AP, UP, and MoHUA
+
+A special-zone category is already used by Gujarat (SPD incl. TOD; SZ1–SZ6), Mumbai (SDZ), Haryana (Special Zone; TOD), Rajasthan (Special-Nature; TOD) and Maharashtra (SEZ)."
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Restrict hazardous and polluting industries, heavy manufacturing, hazardous material storage and other incompatible activities in residential and mixed-use zones, 
+2. Allowing non-polluting and non-hazardous economic activities subject to prescribed safeguards.","Current practice in  MoHUA, Delhi, Andhra Pradesh, Gujarat, Maharashtra, Uttar Pradesh"
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","• Residential zone: allow clinics, offices, creches, coaching on roads of 12 m and above
+• Conditional uses tied to road width and plot size
+• Prohibitions based on pollution category (CPCB), hazard, crowd and nuisance","• UP’s matrix links each activity to a road width – simple and auditable
+• AP caps local commercial at 500 sqm plot / 10 m height and hospitals at 20 beds in residential zone
+• Already practised: AP, UP, Delhi MPD-2047"
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","• Residential zone: allow clinics, offices, creches, coaching on roads of 12 m and above
+• Conditional uses tied to road width and plot size
+• Prohibitions based on pollution category (CPCB), hazard, crowd and nuisance","• UP’s matrix links each activity to a road width – simple and auditable
+• AP caps local commercial at 500 sqm plot / 10 m height and hospitals at 20 beds in residential zone
+• Already practised: AP, UP, Delhi MPD-2047"
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","• Residential zone: allow clinics, offices, creches, coaching on roads of 12 m and above
+• Conditional uses tied to road width and plot size
+• Prohibitions based on pollution category (CPCB), hazard, crowd and nuisance","• UP’s matrix links each activity to a road width – simple and auditable
+• AP caps local commercial at 500 sqm plot / 10 m height and hospitals at 20 beds in residential zone
+• Already practised: AP, UP, Delhi MPD-2047"
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","• Residential zone: allow clinics, offices, creches, coaching on roads of 12 m and above
+• Conditional uses tied to road width and plot size
+• Prohibitions based on pollution category (CPCB), hazard, crowd and nuisance","• UP’s matrix links each activity to a road width – simple and auditable
+• AP caps local commercial at 500 sqm plot / 10 m height and hospitals at 20 beds in residential zone
+• Already practised: AP, UP, Delhi MPD-2047"
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","• Residential zone: allow clinics, offices, creches, coaching on roads of 12 m and above
+• Conditional uses tied to road width and plot size
+• Prohibitions based on pollution category (CPCB), hazard, crowd and nuisance","• UP’s matrix links each activity to a road width – simple and auditable
+• AP caps local commercial at 500 sqm plot / 10 m height and hospitals at 20 beds in residential zone
+• Already practised: AP, UP, Delhi MPD-2047"
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","• Residential zone: allow clinics, offices, creches, coaching on roads of 12 m and above
+• Conditional uses tied to road width and plot size
+• Prohibitions based on pollution category (CPCB), hazard, crowd and nuisance","• UP’s matrix links each activity to a road width – simple and auditable
+• AP caps local commercial at 500 sqm plot / 10 m height and hospitals at 20 beds in residential zone
+• Already practised: AP, UP, Delhi MPD-2047"
+MIX-1,Mixed Use,Mixed-use thresholds,"1. Graded mixed-use permissions based on abutting road width,on 9 m and above road
+2. Wider commercial activities on roads of 12–18 m, professional activity; and intensive commercial and mixed-use activities on roads of 24 m and above, subject to infrastructure capacity.
+3. Encourage vertical and horizontal mixing of compatible activities, subject to road width, accessibility and safety requirements.
+4. Hazardous and polluting activities shall remain prohibited.
+5. Actual permissible activities governed by applicable Master Plan and zoning regulations.
+6- Identification and notification of Mixed use street and Bazaar Streets","1. Major roads and TOD: minimum 33% principal use and maximum 67% other uses (UP). 
+2.Parking is also a parameter to be considered (Delhi & AP)
+3. Maharashtra R2 sub-zone allows all uses on 9–12 m roads without floor caps; 
+4.Delhi MPD-2047 allows professional activity up to 50% of FAR and minimum 18 m ROW for mixed-use streets.
+5. Rajasthan- Commercial use permitted up to 50%."
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),"1- The base FAR to be based on road width instead of plot size.
+2- Residential  could have 2 and commercial / mixed could assign 3",Benchmark states as per suggestive reform: Delhi
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,Range of discounted rate could be fixed around 50% of circle rate,"Discounted rate wrt Circle rate/ Jantri/ ASR.
+Gujarat 40% of Jantri; Mumbai / Maharashtra 50% of ASR."
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,"1-TDR be used on receiving plot upto the max FAR
+2- Up to 1.5 in total permissible FAR
+3- Standard 1:1 conversion could be applied outside and 1.5-2 within transit zone
+4- Permitted sectors for TDR generation- Road/infrastructure, Amenity, Heritage, Public Realm, Slum and urban renewal","Haryana (TOD 1.50), Maharashtra (up to 1.40) and Mumbai (up to 1.0) already permit TDR loading as part of the FAR ceiling."
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"1- Outside transit zone permissible FAR to be based on the road width however, not in case of within zone
+2- Below 9-12 m width- 2 FAR increase gradually based on road width and 45m above unrestricted qualifying road with infra, could be un-restricted considering 
+3- Within transit zone- twice the FAR as applicable in outside zone
+4-For Mixed use,  aggregate FAR cannot exceed the permissible FAR for the plot/pocket.","Other than TOD zone road width could be the determinig factor.
+UP (unrestricted ≥45 m), Maharashtra (2.25–3.0 by road width) and Gujarat (3.6–4.0 along wide roads) already link the cap to road width."
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,"Adopt the Model Building Byelaws 2016 to Exclude stilt, lift, lift lobby, staircase, building services, basement (other habitable use) and parking, balconies, chajjas (sun/rain shades) and canopies from FAR calculation","MoHUA MBBL 2016, Delhi MPD-2047 and Delhi UBBL already exclude these areas from FAR."
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),"TOD FAR within the road-width table above (5 on 15–30 m, 9 on >30 m roads).","Delhi (500), Rajasthan (500 and above) and Mumbai (TOD up to 7.0) already exceed 3.5 in TOD."
+ROW-1,Road Width (ROW),Permissible FAR,"1-The permissible FAR shall be determined as per the width of abutting road and not with minimum plot size attached to any band.
+2- Permissible Floor Area Ratio
+Below 9 m-2
+9 m to below 12 m-3
+12 m to below 18 m-4
+18 m to below 24 m-5
+24 m to below 45 m-6
+45 m and above- No Cap","UP, Mumbai and Gujarat follow the permissible FAR based on road width."
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),Ordinary residential: 9 m; group housing above 100 DUs: 12 m (AP). Minimum road width prescribed by use in one table (UP / AP use-wise tables).,"AP and UP already give one use-wise road-width table; Delhi applies a flat 18 m to group housing and MoHUA 20 m, which blocks infill group housing on 12 m roads."
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"Basic commercial / educational / healthcare: 9 m; offices, commercial complexes, industries, godowns, assembly: 12 m; malls, multiplexes, large hospitals, colleges: 18 m (AP).",AP 9 / 12 / 18 m grading matches UP (6–9 / 12 / 18 m) and Gujarat (9 / 12 / 18 / 24–30 m); a single graded table is already practised in three states.
+ROW-4,Road Width (ROW),Building Height,"Minimum 12 m road for buildings above 24 m (high-rise as per NBCS 2026, 24 m standard); progressively 18 / 24 / 30 m for taller buildings (AP Table 18).",Maharashtra already requires 12 m for buildings above 24 m; Mumbai permits 9 m road up to 70 m height; AP grades 12–30 m by height. Delhi’s flat 18 m for all high-rise and MoHUA’s generic 12 m do not differentiate by height.
+ROW-5,Road Width (ROW),Road Width Range (ROW),,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),"12–18 m (Rajasthan, UP TOD policies); TOD may rely on a proposed continuous 18 m road (Delhi MPD-2047).",Rajasthan and UP TOD policies already accept 12–18 m; Delhi’s min. 18 m can be met through a proposed road.
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),Minimum plot for group housing with 3000 sqmt and above with functional / fire-access needs to govern.,"MoHUA, Delhi,  Maharashtra, Mumbai and MoHUA prescribe no uniform minimum for apartment development; large thresholds (Rajasthan 5,000, AP 4,000, Delhi 3,000 sq m) restrict infill housing."
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Retain minimum plot area only for space-intensive uses (hospitals, schools, colleges, multiplexes, malls, fuel stations), adopting the UP / AP use-wise lists.",UP and AP already list use-wise minimums; these are tied to the functional needs of the activity rather than to general building control.
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),Based on transit zone 500-800 m,"Delhi reduced TOD minimum from 1 ha to 2,000 sq m (06.04.2026) and AP high-rise minimum from 2,000 to 1,500 sq m (29.07.2026) — recent state practice is to lower plot thresholds."
+SET-1,Setbacks,"Front, side and rear setbacks (m)","1- No mandatory setbacks for plots below 200 sqm and front setbacks for plots below 300 sqm.
+2- Dispensing with setbacks, and the aggregation of an equivalent area for public roads and amenities
+3- Set-back minimums should increase dependent on height instead of by plot size
+4- Minimise the front setbacks by removing compund walls to achieve active frontage.",Delhi already has nil setbacks up to 100 sq m (front) / 250 sq m (side-rear); UP nil sides / rear below 150/500 sq m; Rajasthan nil up to 90 sq m
+SET-2,Setbacks,Plot size with nil setbacks (sq m),Nil setbacks for plots below 200 sq m; nil front setback below 300 sq m.,"Maharashtra already allows nil side / rear up to 1,000 sq m in congested areas; Haryana nil sides at all sizes — a 200 / 300 sq m threshold is within existing state practice."
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)","1- High-rise (above 24 m): side / rear setback H/5, max. 12 m, above 120 m: 20 m for light and ventilation sides","Maharashtra (H/5, max. 12 m) and Mumbai (H/4, max. 12 m up to 70 m) cap setbacks;"
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","No front setback below 300 sq m, a build-to line or active frontage on mixed-use streets, and the setback reduced by the width of land surrendered for road widening, with FAR or TDR for that land.","Delhi, Mumbai and Gujarat already allow no front setback on small plots, and Rajasthan, Maharashtra and AP already relax it where land is given up for road widening."
+GC-1,Ground Coverage,Maximum ground coverage (%),"Not advisable to have a ground coverage since FAR, setbacks, and open space requirements already constrain the developable extent.","Predominantly setback and open space requirement based, without a fixed ground coverage percentage.
+Already practised: Mumbai, Maharashtra, Gujarat, AP and UP (coverage after setbacks)"
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),"No separate GC cap in TOD; coverage to follow setbacks, open space and active-frontage norms.","Delhi MPD-2047 already lets the TOD Committee relax ground coverage where height limits FAR; fixed 40–50% TOD caps (Delhi, Haryana, Rajasthan, UP) cut achievable FAR on smaller plots."
+HT-1,Building Height,Maximum permissible building height (m),"1- It is not advisable to have  height restriction (apart from those dictated by air safety and other statutory considerations) since FAR, setbacks, and open space requirements already constrain the developable extent.
+No height cap.
+2- To adopt the 24 m standard prescribed by the National Building Construction Standards (NBCS) 2026 for high-rise buildings.","UP and Haryana already allow unrestricted height for group housing and commercial; Delhi MPD-2047 has no restriction (NR) for group housing, ARHC, CC/DC, hotels, hospitals and warehousing; Mumbai has no uniform numerical maximum."
+HT-2,Building Height,High-rise threshold,To adopt the 24 m standard prescribed by the National Building Construction Standards (NBCS) 2026 for high-rise buildings.,"High-rise thresholds currently differ — MoHUA 15 m, Rajasthan 15 m, AP 18 m, Maharashtra 24 m, Mumbai 32 m; a single 24 m standard aligns fire, setback and road-width norms (Maharashtra already uses 24 m)."
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",10-20% recreational open space for sites based on the plot sizes.,"Maharashtra already sets 10% at ≥4,000 sq m; Gujarat, UP and AP also use 10% as the standard, while Haryana 15% and  MoHUA has minimum 20% of recreational open space provision."
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","Layouts up to 3,000 sq m exempt; above that, percentage on excess area (telescopic, UP); minimum pocket 200 sq m, width 6 m.","UP already uses a 3,000 sq m exemption with telescopic calculation and 200 sq m / 6 m minimum; Gujarat applies the same 200 sq m minimum common plot."
+PARK-1,Parking,Parking provision criteria,"1- ECS based on built-up area and building use.
+2- Plotted housing: 2 ECS for plots of 250–300 sq.m; above 300 sq.m: 1 ECS/100 sq.m built-up area. Group housing and cluster housing: 1ECS/100 sq.m.,","Maharashtra, Delhi,	Mumbai,	Haryana,	Rajasthan,	UP and 	MoHUA using ECS as per built-up area"
+PARK-2,Parking,Residential,ECS per 100 sq m of built-up area / per-DU norm by unit size; maximum 3 cars per DU (Rajasthan); no car parking for units below 30 sq m carpet (Maharashtra).,"Rajasthan already caps at 3 cars/unit; Maharashtra and Mumbai size parking per DU and exempt very small units; percentage-of-FSI norms (Gujarat, AP 20% of BUA) over-provide on large units."
+PARK-3,Parking,Commercial / Mixed use,ECS per 100 sq m by use (Delhi MPD-2047: 2 ECS local / 3 ECS CC-DC-hotels); mixed use 2 ECS / 100 sq m of non-residential area.,"Delhi MPD-2047, MoHUA and UP already express norms as ECS / 100 sq m, which is easy to check in OBPS; Gujarat (up to 50% of FSI) and AP (30–60% of BUA) are high-burden."
+PARK-4,Parking,Industrial,"Industrial: 1 ECS / 300 sq m (Haryana, UP data centres / industry).","Haryana and UP already use 1 ECS / 300 sq m; 2 ECS / 100 sq m (MoHUA, Delhi) is excessive for low-occupancy industry."
+PARK-5,Parking,Institutional / PSP,ECS / 100 sq m by use (Delhi MPD-2047: government offices 1 ECS; hospitals 3 ECS; schools 1.33–2 ECS).,"Delhi MPD-2047 already gives a compact use-wise ECS list; per-bed / per-seat norms (Haryana, Maharashtra) can be retained for hospitals and assembly."
+PARK-6,Parking,Transportation,,
+PARK-7,Parking,Recreational / Other uses,TOD: 1 ECS / 100 sq m FAR area as maximum (Delhi MPD-2047); data centres at 50% of applicable requirement (Mumbai).,Delhi MPD-2047 TOD norm and Mumbai / UP data-centre norms already reduce parking for low-occupancy and transit-served uses.

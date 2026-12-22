@@ -1,0 +1,11 @@
+﻿file,state,regulation
+mohua.csv,MoHUA (national model),Model Building Bye laws 2016
+gujarat.csv,Gujarat,"CGDCR, 2017"
+maharashtra.csv,Maharashtra,"UDCPR, 2020"
+mumbai.csv,Maharashtra,BMC DCPR 2034 (Mumbai)
+delhi-ubbl-2016.csv,Delhi,Delhi UBBL 2016
+delhi-mpd-2047.csv,Delhi,Delhi Master Plan 2047
+haryana.csv,Haryana,Haryana Building Code 2017 (Amendments upto 05.06.2026)
+rajasthan.csv,Rajasthan,Rajasthan Building Bye laws 2025
+uttar-pradesh.csv,Uttar Pradesh,Model Building Bye laws 2025
+andhra-pradesh.csv,Andhra Pradesh,"AP Building Rules, 2017 (as amended)"

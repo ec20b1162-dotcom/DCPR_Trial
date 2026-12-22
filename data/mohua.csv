@@ -1,0 +1,78 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential
+2. Commercial
+3. Industrial
+4. Transportation
+5. Public / semi-public 
+6. Mixed use",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.No uniform national zone-wise negative list prescribed. 
+2.Activities must conform to applicable Master Plans and local zoning regulations. 
+3.Hazardous occupancies, inflammable material storage, industrial processes and incompatible mixed occupancies are subject to prescribed fire, structural and environmental safety requirements. 4.Unauthorised change of occupancy is restricted.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Professional use up to 25% FAR or 100 sqm",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Passenger accommodation 15–25% of floor area",,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Farm houses above 1 ha",,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1-Mixed land-use building recognised as a combination of residential and non-residential activities. 
+2-Different activities may utilise FAR applicable to their respective uses, including purchasable FAR.
+3- Actual permissible activities governed by applicable Master Plan and zoning regulations.
+4- Aggregate FAR cannot exceed the permissible FAR for the plot/pocket.
+5- Parking standard: 2 ECS per 100 sq. m. of built-up area for mixed land use, including professional activities.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),"Base FAR prescribed according to land use, plot size, development type and applicable Master Plan/building regulations.",,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,Provision of Purchasable FAR on plots existing on roads ≥24 m (≥18 m institutional / industrial),,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,No nationally uniform numerical TDR loading limit prescribed.,,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"No single nationwide maximum FAR. Floating FAR is linked to infrastructure carrying capacity, building height, road width and plot size.",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),-,,,
+ROW-1,Road Width (ROW),Permissible FAR,"No single nationwide maximum FAR. Floating FAR is linked to infrastructure carrying capacity, building height, road width and plot size.",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),Multistorey group housing: 20 m or as prescribed under the Master Plan/Development Plan.,,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),Buildings covered under fire safety provisions of Clause 11.1: minimum 12 m main street. Purchasable FAR for specified uses: roads of 18 m and above.,,,
+ROW-4,Road Width (ROW),Building Height,"20 m width for multistorey group housing or as prescribed in the Master Plan.
+
+1.5 × abutting road width + front open space, subject to FAR and other applicable controls.",,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Min. 9 m approach road (high-rise); 12 m main street for fire-covered buildings
+• Multistorey group housing: 18–20 m
+• Purchasable FAR on 24 m roads (18 m institutional / industrial)
+• Petrol pumps only on roads of 30 m and above",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),-,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Residential plots: 30 to 3,000 sq m 
+• LIG: min. 30 sq m (15 sq m in cluster planning)
+• Slum / resettlement: 25 sq m (18 sq m with clubbed open space)
+• Group housing: min. 3,000 sq m (5,000 in hill towns)",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"Minimum plot size for group housing	 3,000 m²",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),-,,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),No specific numerical TOD minimum,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Front- As per applicable Master Plan and local development regulations. 
+Side/Rear- Height-based exterior open space: 10 m height: 3; 15 m: 5; 18 m: 6; 21 m: 7; 24 m: 8; 27 m: 9; 30 m: 10; 35 m: 11; 40 m: 12; 45 m: 13; 50 m: 14; ≥55 m: 16.",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),Cluster / slum plots 18–30 sq m (100% coverage),,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",6 m all round up to 40 m; 9 m beyond 40 m,,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Setbacks as per Master Plan / URDPFI; no specific front relaxation
+• Land for road widening handed over by undertaking; setback land forms part of public street
+• Setback infringement up to 30 cm compoundable",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"Residential: 
+{Plotted Up to 50 sq.m: 75%; above 50–250 sq.m: 65%; above 250–500 sq.m: 55%; above 500–1,000 sq.m: 45%; above 1,000–1,500 sq.m: 40%; above 1,500–3,000 sq.m: 33.3%.; Group housing GH 25–35%, Slum 35% (175 DU/ha), 
+LIG 100% (15sqm-30sqm), Studio apt 33.3%}
+Commercial: 40%, Industrial: 60% (<400sqm light & service industry), PSP: 30% 
+Socio-cultural: 30%",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),-,,,
+HT-1,Building Height,Maximum permissible building height (m),The model provision specifies 1.5 times the abutting road width plus front open space. No single nationwide absolute maximum height.,,,
+HT-2,Building Height,High-rise threshold,Buildings of 15 m and above attract applicable high-rise/fire safety provisions.,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",No single uniform recreational open space percentage identified for all development categories. Minimum 20% of recreational open space to remain unpaved under applicable environmental provisions.,,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)",Green cover provision: minimum one tree per 80 sq.m of land under applicable environmental conditions.,,,
+PARK-1,Parking,Parking provision criteria,"ECS as per plot size
+Plotted housing: 2 ECS for plots of 250–300 sq.m; above 300 sq.m: 1 ECS/100 sq.m built-up area. Group housing and cluster housing: 2 ECS/100 sq.m., Local shopping: 2 ECS; community/district centres, Industrial: 2 ECS; public buildings: 1.8 ECS; semi-public facilities and hospitals: 2 ECS; 
+ 2 ECS per 100 sq. m. of built-up area for mixed land use, including professional activities.",,,
+PARK-2,Parking,Residential,"Plotted housing: 2 ECS for plots of 250–300 sq.m; >300 sq.m: 1 ECS/100 sq.m built-up area. 
+Group housing and cluster housing: 2 ECS/100 sq.m.",,,
+PARK-3,Parking,Commercial / Mixed use,"Local shopping: 2 ECS; community/district centres, commercial centres and hotels: 3 ECS; 
+Mixed use: 2 ECS per 100 sq.m floor area.",,,
+PARK-4,Parking,Industrial,Industrial: 2 ECS,,,
+PARK-5,Parking,Institutional / PSP,"Public buildings: 1.8 ECS; 
+Semi-public facilities and hospitals: 2 ECS; 
+Post offices: 1.33 ECS; Community halls: 3 ECS per 100 sq.m.",,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,-,,,

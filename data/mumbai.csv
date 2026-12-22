@@ -1,0 +1,78 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential Zone (R)
+2. Commercial Zone (C) 
+3. Industrial Zone (I)
+4. Special Development Zone (SDZ)
+5. Natural Area Zone (NA)
+6. Green Zone (GZ)",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Residential/commercial: Non-compatible activities restricted through activity-wise permissions in Tables B and C. Offensive industrial processes involving smoke, dust, odour, noise or vibration restricted. 
+2.Industrial: New industries must be non-polluting and non-hazardous, with Maharashtra Pollution Control Board clearance. 
+3.SDZ: Predominantly affordable housing, public open spaces and social infrastructure. 
+4.Natural/green zones: Development restricted to specified uses and environmental approvals.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Clinics; hospitals on roads of 18.3 m
+• Convenience shops on ground floor (road 12 m)",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1-Residential Zone (R): Recognised as a mixed-use zone with residential use predominating. 
+2-Commercial Zone (C): Recognised as a mixed-use zone with commercial use predominating. 
+3-Residential, retail, offices, hospitality, educational, healthcare and other compatible activities permitted as per specified conditions. 
+4-Conversion of industrial land to other permissible uses allowed under prescribed regulations.
+5- Permissibility depends on activity, road width, location and other conditions under Regulation 34. 
+6-No single uniform residential-commercial percentage applies across all mixed-use development.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),Residential/commercial: Island City 1.33; Suburbs 1.0; Industrial 1.0. Certain restricted areas have lower FSI.,,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"General: 50% of ASR, 
+TOD: 50% of ASR (50% rebate first 12 months)",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,"Island City: 0.17–0.83; Suburbs: 0.50–1.0, depending on road width. Normally permitted on roads of 9 m and above.",,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"2.0–2.5 suburbs, 3.0 island; TOD 2.25–7.0",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),-,,,
+ROW-1,Road Width (ROW),Permissible FAR,"Below 9 m-1.8
+9 m to below 12 m-2
+12 m to below 18 m-2.4
+18 m to below 27 m-2.7
+27 m and above-3",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),Generally 6 m for ordinary buildings.,,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),Special/assembly buildings up to 32 m height: 12 m; above 32 m: 18 m.,,,
+ROW-4,Road Width (ROW),Building Height,9 m: height above 32–70 m; 12 m: above 70–120 m; 18 m: above 120 m.,,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Means of access: 6–12 m by length and area served (residential / commercial)
+• Industrial access: 9 / 12 / 15 m
+• FSI slabs: <9, 9–12, 12–18, 18–27, ≥27 m",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),-,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Residential / commercial: 25–40 sq m (row); 40–125 (row / semi-detached); ≥125 (detached, min. 9 m side)
+• R&R / slum: 21 sq m (width 3 m)
+• Industrial: 300 sq m (width 15 m)",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"For Group Housing Scheme :-
+For a plot of land, admeasuring 4000 Sq.m. or more",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"General commercial: 25; Industrial: 300 (minimum width 15 m); Public/marriage hall: 1,000; Cinema/assembly hall: 3 sq.m per seat; Petrol filling station without service bay: 545; with service bay: 1,100; CNG station: 300.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","As per road width
+Front: 3.0 m island / 4.5 m elsewhere; 6 m on roads >52 m
+Side / rear: Min 3.6 m (residential) / 4.5 m (commercial); H/5 up to 32 m",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),-,,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",H/4 max 12 m (32–70 m); above 120 m: 20 m for light and ventilation sides,,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Plots <60 sq m: no front open space if access ≥3 m
+• Narrow plots (depth 9–11.5 m): front open space 3 m
+• Front open space measured from road-widening line; FSI / TDR for surrendered land
+• Rehab / redevelopment schemes up to 32 m height: front open space 3 m",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"No general fixed percentage. Governed by mandatory marginal open spaces, setbacks and building height.",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),No separate fixed percentage; governed by marginal spaces and building height,,,
+HT-1,Building Height,Maximum permissible building height (m),"Height above 32–70 m: minimum 9 m road; above 70–120 m: 12 m road; above 120 m: 18 m road. Specified redevelopment schemes: 9 m road for height up to 120 m and 13 m road for height above 120 m, subject to CFO clearance.",,,
+HT-2,Building Height,High-rise threshold,No uniform numerical maximum height. Buildings above 32 m are classified as high-rise for the purposes of the access provisions.,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",-,,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)",-,,,
+PARK-1,Parking,Parking provision criteria,"Cars per flat, by carpet area
+Dwelling carpet area up to 45 sq.m: 1 car/4 units; above 45–60: 1 car/2 units; above 60–90: 1 car/unit; above 90: 2 cars/unit.",,,
+PARK-2,Parking,Residential,"Dwelling carpet area up to 45 sq.m: 1 car/4 units; above 45–60: 1 car/2 units; above 60–90: 1 car/unit; above 90: 2 cars/unit. 
+Additional 25% visitor parking.",,,
+PARK-3,Parking,Commercial / Mixed use,"Retail: 1 car/40 sq.m for first 800 sq.m and 1 car/80 sq.m thereafter; offices: 1 car/37.5 sq.m for first 1,500 sq.m and 1 car/75 sq.m thereafter; Hotels: 1 car/100 sq.m; Restaurants: 1 car/25 sq.m.",,,
+PARK-4,Parking,Industrial,Industrial/storage: 1 car/150 sq.m;,,,
+PARK-5,Parking,Institutional / PSP,"Educational: 1 car/35 sq.m of Administrative/public service area; 
+Hospitals: 1 car/150 sq.m (government hospitals: 1/600 sq.m); 
+Assembly: 1 car/12 seats.",,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,"Data centres: 50% of applicable parking requirement.
+Multi-level parking lots: Min. area 1000sqm, Public Parking shall be limited to G + 4 and three basements.",,,

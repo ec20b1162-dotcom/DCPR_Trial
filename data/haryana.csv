@@ -1,0 +1,80 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential Zone
+2. Commercial Zone
+3. Industrial Zone
+4. Transport and Communication Zone
+5. Public Utility Zone
+6. Public and Semi-Public Zone 
+7. Parks and Open Spaces Zone
+8. Special Zone
+9. Mixed Land-Use Zone
+10. TOD (residential, commercial institutional) 
+11. Agriculture Zone
+12. Natural Conservation Zone",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Residential: Incompatible industrial, storage and commercial activities restricted. 
+2.Agriculture: Non-agricultural activities require applicable CLU permission, except expressly permitted uses. 3.Natural Conservation: Development subject to conservation and environmental restrictions. 
+4.Government-exclusive sectors: Private CLU/licensing restricted. Development may also be withheld in sectors lacking adequate infrastructure.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Professional consultancy up to 25% of built-up area or 50 sqm",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Labour dormitories up to 10% FAR",,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Hostels 20% and staff housing 10% of covered area",,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"• Mixed land-use sites/plots expressly recognised. 
+• Residential and commercial components permitted in accordance with approved zoning plans.
+ • Mixed land-use development specifically provided for within Transit-Oriented Development (TOD) zones.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),Group housing (GH): 1.50/1.75; affordable group housing (AGH): 2.25; commercial: 1.75; mixed land use: 1.75; TOD: 2.5/3.5.,,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"Additional purchasable FAR under applicable licensing, TOD and sector-specific policies. Rate of purchasable FAR on plotted Res.- per sqmt based on zone potential- Order dt 10.09.2024",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,GH: additional 1.25–1.50; AGH: 0.75; commercial/mixed use: 1.25; TOD: 1.50; NILP-commercial: 1.50.,,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"GH, AGH, commercial and mixed use: 3.0 with TDR; NILP-commercial: 4.5; TOD: 4.0/5.0 with TDR.",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),350,,,
+ROW-1,Road Width (ROW),Permissible FAR,,,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),-,,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),Sector/internal circulation roads of 18–30 m are recognised under specified licensing approach provisions.,,,
+ROW-4,Road Width (ROW),Building Height,"Minimum 6 m motorable fire access and entrance for applicable buildings. Under TOD policy, conversion of specified plotted colonies into mixed land use requires abutting roads of 18/24 m.",,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• No ROW slabs in the Code; road widths as per approved layout / zoning plan
+• Fire access: 6 m motorable, 9 m turning radius
+• Height up to 1.5 × abutting road width + front open space (specified uses)",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),-,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Core areas: up to 60 to above 450 sq m
+• Other areas (plotted): up to 100 to 1,000 sq m
+• EWS sites up to 100 sq m: relaxation allowed",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),Group Housing Colony – Licensing starts with 4000.,,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),-,,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),"16,187 m²  for independent group housing; 0.5 acre (2,023 m²) for specified redevelopment",,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Plot size base: 
+Front: 1.0–3.0 m (core 0.5–4.5 m)
+Side / rear: Rear 1.5–3.0 m (core 0.5–4.0 m); sides nil",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),Sides nil at all sizes; front and rear always required,,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",-,,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Building line as per zoning plan; compulsory building line under architectural control
+• Core areas: front setback 0.5–4.5 m; adjustable to achieve GC (rear fixed)
+• Special zoning where setbacks are not feasible",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"Core areas: Up to 60 sq.m: 85%; 60–150 sq.m: 80%; 150–225 sq.m: 70%; 225–450 sq.m: 60%; above 450 sq.m: 50%. Non-core areas: Up to 250 sq.m: 75%; above 250–1,000 sq.m: 66%
+affordable group housing and TOD-  35%. 
+Core-area commercial: 40–100%",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),Max.40% of plot,,,
+HT-1,Building Height,Maximum permissible building height (m),"Residential plotted development: generally 16.5 m, subject to applicable zoning and floor permissions. Group housing: unrestricted. Commercial, institutional and industrial buildings: generally unrestricted for specified categories.",,,
+HT-2,Building Height,High-rise threshold,Amendment dated 08.12.2025 provides unrestricted height for specified commercial developments.,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",Minimum 15% of total site area as organised open space under the applicable group housing provisions.,,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)",-,,,
+PARK-1,Parking,Parking provision criteria,"Plot size (Plotted);  number of dwelling units (Group H)
+Plotted housing, per floor: up to 100 sq.m: 0.5 ECS; 100–250: 1 ECS; 250–500: 1.5 ECS; ≥500: 2 ECS. 
+
+Group housing: 1.5 ECS/dwelling unit, with additional 5% of total parking for EWS flats.",,,
+PARK-2,Parking,Residential,"Plotted housing, per floor: up to 100 sq.m: 0.5 ECS; 100–250: 1 ECS; 250–500: 1.5 ECS; ≥500: 2 ECS. 
+
+Group housing: 1.5 ECS/dwelling unit, with additional 5% of total parking for EWS flats.",,,
+PARK-3,Parking,Commercial / Mixed use,"Commercial complexes, shopping malls, restaurants and multiplexes: 1 ECS/50 sq.m covered area; 
+Offices/IT parks: 1 ECS/75 sq.m; Designated shopping markets: 65% of site area.",,,
+PARK-4,Parking,Industrial,Industrial: 1 ECS/300 sq.m,,,
+PARK-5,Parking,Institutional / PSP,"Hospitals: 1 ECS/2 beds plus visitor parking of 1 ECS/4 beds; 
+Assembly: 1 ECS/40 sq.m; 
+Schools: 15% of site area; 
+Colleges: 1 ECS/200 sq.m; Government offices/hotels: 1 ECS/75 sq.m.",,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,-,,,

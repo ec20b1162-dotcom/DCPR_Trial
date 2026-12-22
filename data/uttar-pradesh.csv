@@ -1,0 +1,87 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1-	Residential
+2-	Commercial
+3-	Industrial
+4-	Office
+5-	PSP
+6-	Traffic & Transportation
+7-	Park/ open/ Play Ground
+8-	Recreational
+9-	Agriculture
+Note: Mixed defined as a land use zones in Master Plans",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1. Residential: Heavy manufacturing, hazardous industries and incompatible activities restricted.
+2. Industrial: Residential and commercial activities subject to ancillary-use limits.
+3. Forest, green belt, parks and recreational areas: Incompatible commercial, residential and industrial development restricted. Hotel development subject to exclusions relating to protected green areas, hazardous industrial zones and flood-affected areas. Conditional activities may attract impact fees.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Mixed-use zone: any mix from 0 to 100%",,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Prohibited:
+• Housing, shops above 100 sqm, hotels, offices",,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1- Mixed-use development permitted in: (a) designated mixed-use zones in Master Plans; (b) mixed-use plots in approved layouts; (c) notified Bazaar Streets; (d) specified major roads; and (e) TOD zones. Residential, commercial, institutional, office and other compatible activities permitted.
+2- Designated mixed-use zones/plots: 0–100% mixing flexibility, subject to zoning. 
+3- Notified Bazaar Streets below 18 m width: commercial on first two floors and residential above.
+ 4- Major roads: minimum 24 m width in cities above 10 lakh population and 18 m in cities below 10 lakh population. 
+5- Major roads and TOD: minimum 33% principal use and maximum 67% other uses, with any single secondary use not exceeding the principal use. 
+6- Transportation TOD has separate provisions.",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),Residential plotted: 1.25–2.0 (based on plot size); group housing: base FAR 2.5 in specified non-built-up areas (based om road width).,,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"1- Purchasable FAR (PFAR) and premium purchasable FAR (PPFAR) is dependent on width of the approach road  (ROW)
+2- PFAR- 20% to 100%; PPFAR- 20% to unlimited(≥45m-unlimited)
+3- For plotted are Max. Permissible FAR based on plot size 
+4- TOD 150–350% of base, based on road width",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,20–50% of base FAR by road width (≤ purchasable limit),,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"Outside TOD: 1.4, 2.0 and 3.5 times respective base FAR, and unrestricted FAR for qualifying roads ≥45 m. TOD: 1.5, 2.5 and 3.5 times base FAR and unrestricted FAR according to road width. Residential plotted development capped at 2.0. Group housing with Max FAR with 2.10 on road b/t 9-12 m road and on Affordable Group Housing 2.4 FAR on road b/t 9-12 m ; qualifying 24–45 m roads: 8.75.",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),As per applicable bye-laws,,,
+ROW-1,Road Width (ROW),Permissible FAR,"Built-up/ Non- Builtup Area
+9 to below 12 m- 2.10
+12 to below 24 m- 3/ 5
+24 to below 45 m- 5/ 8.75
+45 m and above- unrestricted",,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),Plotted residential: 4 m in built-up areas; 7.5 m for plots on one side and 9 m for plots on both sides in specified layouts. Group housing: 9 m in built-up areas and 12 m in non-built-up areas.,,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),Retail shops: 6–9 m; commercial complexes/offices: 12 m; shopping malls/multiplexes: 18 m; hospitals: 9–18 m; medical colleges/universities: 24 m; industrial: 9–12 m; warehouses: 12 m.,,,
+ROW-4,Road Width (ROW),Building Height,"Group housing: 9–12 m, subject to other applicable safety provisions. Mixed-use development along major roads: 18/24 m, depending on city population and applicable Chapter 8 provisions.",,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Internal roads: 4–9 m (built-up) / 7.5–30 m (non-built-up), by length
+• EWS / LIG: min. 6 m motorable
+• FAR slabs: <12, 12–24, 24–45, ≥45 m",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),12-18m,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Single unit: min. 35 sq m (no limit in built-up areas); multi-unit: 150 sq m
+• Slabs: 35–150 / 150–300 / 300–500 / 500–1,200 / ≥1,200 sq m
+• EWS 35–40; LIG 40–50 sq m
+• Sub-divided plot: min. 100 sq m",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"Built-up areas: 1,000; Non-built-up areas: 1,500, including specified affordable group housing developments.",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Retail shops: above 10; Convenience shopping: above 100; Commercial complex: above 300; Shopping mall: above 3,000; Hotels above 20 rooms: 500; Multiplex: 3,000; Nursing home: 300; Hospitals above 50 beds: 3,000; Nursery school: 500; Primary school: 1,000; Secondary school: 2,000; Degree college: 5,000; University: 20,000.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),TOD (as per TOD policies): Min 1 Hectare & Above 1 Hectare scheme,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","Plot size base: 
+Front: 1 m (<150 sq m) to 6 m (≥1,200 sq m)
+Rear: Up to 150 sq.m: Nil; above 150–300: 1.5; above 300–500: 3; above 500–1,200: 4.5; above 1,200: 6.
+Side:Up to 500 sq.m: Nil; above 500–1,200: 1.5 on one side; above 1,200: 1.5 on both sides. Group housing up to 15 m height: 5 m all-round.",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),<150 sq m: sides and rear nil (front 1 m),,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)",5 m (15 m height) to 15 m front (≥51 m),,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Row housing <150 sq m: front 1 m
+• Arcade up to 3 m wide in front of lined shops
+• Bazaar streets: front open space 3–9 m by proposed road width
+• Mandatory building line under architectural control",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"No fixed percentage. Maximum ground coverage after ensuring prescribed setbacks, in both built-up and non-built-up areas.",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),"•Min 1 Hectare- 40-50% of plot
+•Above 1 Hectare scheme- 30-40% of plot",,,
+HT-1,Building Height,Maximum permissible building height (m),"Residential plotted single-unit: 15 m; plotted multi-unit: 17.5 m; group housing: unrestricted. Commercial complexes, shopping malls, hotels, cinemas and healthcare buildings: unrestricted.",,,
+HT-2,Building Height,High-rise threshold,-,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)",Residential layouts: With Zonal Development Plan (ZDP): 10%; without ZDP: 15%. Non-residential layouts: With ZDP: 5%; without ZDP: 10%. Zonal Development Plan: minimum 5% of zone area as parks/open spaces/green areas.,,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)","Layouts up to 3,000 sq.m exempt from mandatory recreational reservation.
+Minimum open space: 200 sq.m; average width: 6 m.",,,
+PARK-1,Parking,Parking provision criteria,"Dwelling floor area 
+Dwelling floor area above 50–100 sq.m: 1 ECS; above 100–150: 1.25 ECS; above 150: 1.5 ECS. Group housing units up to 50 sq.m: 2 sq.m parking area/unit. EWS: 2 sq.m/unit;",,,
+PARK-2,Parking,Residential,Dwelling floor area above 50–100 sq.m: 1 ECS; above 100–150: 1.25 ECS; above 150: 1.5 ECS. Group housing units up to 50 sq.m: 2 sq.m parking area/unit. EWS: 2 sq.m/unit; LIG: 4 sq.m/unit. Group housing: additional 10% visitor parking.,,,
+PARK-3,Parking,Commercial / Mixed use,"Shops: 1 ECS/100 sq.m; 
+Commercial complexes: 2 ECS; malls: 3 ECS; 
+Hotels: 1.25 ECS; 
+Multiplexes: 1.75 ECS; 
+Wholesale markets: 2.5 ECS; 
+Offices: 2 ECS in metros and 1.5 ECS elsewhere, per 100 sq.m.",,,
+PARK-4,Parking,Industrial,-,,,
+PARK-5,Parking,Institutional / PSP,-,,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,Healthcare: 1.5 ECS/125 sq.m with prescribed ambulance parking; educational: 1 ECS/125 sq.m plus bus parking; industrial/data centres: 1 ECS/300 sq.m; flatted factories: 1 ECS/200 sq.m; stadiums: 1 ECS/20 seats.,,,

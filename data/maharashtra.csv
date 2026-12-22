@@ -1,0 +1,99 @@
+﻿parameter_id,section,parameter,value,source_link,effective_date,last_verified
+LUZ-1,Land Use Zones,Land-use zones,"1. Residential Zone (R1+R2-including equivalent mixed-use zones)
+2. Low-Density Residential Zone
+3. Future Urbanisable Zone
+4. Commercial Zone
+5. Industrial Zone
+6. Loom Industry-cum-Residential Zone
+7. Public and Semi-Public Zone
+8. Agricultural Zone
+9. Green Belt / River Protection Belt
+10. Traffic and Transportation Zone
+11. Regional Park Zone
+12. Tourism Development Zone
+13. Afforestation Zone
+14. Hilltop–Hill Slope Zone
+15. Green Zone-2
+16. Forest Zone
+17. Defence Zone
+18. Mines and Quarry Zone
+19. Public Utility Zone
+20. Woodland Corridor
+21. Special Economic Zone (SEZ)
+22. Airport and Allied Activities / Service Zone",,,
+USE-1,Use Premises,Permitted/ Prohibitted activities,"1.Residential: Industrial and commercial activities outside the permitted-use schedule restricted; certain activities require minimum road widths or independent premises. 
+2.Industrial: Conversion to residential/commercial use subject to Regulation 4.8.1, premium and prescribed conditions. 
+3.Agriculture: Non-agricultural development restricted except specified permissible activities. 
+4.Green belt, forest and hill slopes: General urban construction restricted to expressly permitted uses.",,,
+USE-2,Use Premises,"Residential – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Clinics, nursing homes up to 20 beds
+• Professional office up to 50 sqm; convenience shops on ground floor
+• Primary schools, creche, coaching up to 100 sqm",,,
+USE-3,Use Premises,"Commercial / Mixed use – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-4,Use Premises,"Industrial – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Service industries without limits; any industry with 23 m buffer
+• Banks, canteens, staff quarters up to 25% built-up area
+Prohibited:
+• Polluting industry within 23 m of residential use",,,
+USE-5,Use Premises,"Institutional / PSP – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)","Permitted:
+• Commercial up to 15% of built-up area",,,
+USE-6,Use Premises,"Transportation – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+USE-7,Use Premises,"Recreational & Other uses – numeric caps on permitted / prohibited uses (area, % FAR, road width, beds)",-,,,
+MIX-1,Mixed Use,Mixed-use thresholds,"1-R1 Zone: Residential and compatible neighbourhood commercial, professional, educational and other ancillary activities. 
+2-R2 Zone: Wider range of commercial, residential and mixed activities, generally without floor or area restrictions except specified uses. 
+3-Commercial Zone: All R2 uses and additional commercial activities.
+4- Industrial Zone: Residential/commercial development permitted under prescribed conditions.
+5- Loom industry-cum-residential development is expressly permitted.
+6-  R2: minimum road width of 9 m in congested areas and 12 m in non-congested areas (9 m for specified smaller municipal bodies).",,,
+FAR-1,Floor Area Ratio (FAR / FSI),Base FAR (General and TOD),Basic 1.10 (non-congested); 1.5–2.0 congested,,,
+FAR-2,Floor Area Ratio (FAR / FSI),Additional / Purchasable / premium FAR (max.); premium rate as % of circle rate,"Up to 60% (80% non-residential)
+General: 50% of ASR, 
+TOD: 30% (≤60 sq m tenements) / 35% of ASR",,,
+FAR-3,Floor Area Ratio (FAR / FSI),TDR,Municipal corporations: up to 1.40. Other authorities: up to 1.10. Generally permitted on roads of 9 m and above.,,,
+FAR-4,Floor Area Ratio (FAR / FSI),Maximum permissible FAR,"Municipal corporations: 12–15 m road: 2.25; 15–24 m: 2.50; 24–30 m: 2.75; ≥30 m: 3.0. Other authorities: corresponding FAR 2.0, 2.1, 2.3 and 2.5.",,,
+FAR-5,Floor Area Ratio (FAR / FSI),Areas exempted from FAR,Available,,,
+FAR-6,Floor Area Ratio (FAR / FSI),FAR in TOD zone (as per TOD policies),-,,,
+ROW-1,Road Width (ROW),Permissible FAR,,,,
+ROW-2,Road Width (ROW),Minimum road width – Residential / Group housing (m),"EWS layouts may have internal roads of 4.5–6 m, subject to prescribed length.",,,
+ROW-3,Road Width (ROW),Minimum road width – Commercial / Institutional / Other uses (m),"R2 commercial/mixed-use zone: generally 9 m in congested areas and 12 m in non-congested areas, with exceptions for specified authorities. Non-residential layout internal roads: 12, 15 and 18 m, depending on road length.",,,
+ROW-4,Road Width (ROW),Building Height,< 12 m → 24 m; ≥ 12 m → 50–70 m fire approval.,,,
+ROW-5,Road Width (ROW),Road Width Range (ROW),"• Internal roads: 9 / 12 / 15 m residential; 12 / 15 / 18 m non-residential; 7.5–15 m group housing (by length)
+• EWS layouts: 4.5–6 m
+• FSI / TDR slabs: <9, 9–12, 12–15, 15–24, 24–30, ≥30 m",,,
+ROW-6,Road Width (ROW),Minimum ROW for TOD (as per TOD policies),-,,,
+PLOT-1,Plot Sizes (sqm),Plot Size Range (sqm),"• Residential / commercial: min. 30 sq m; EWS / slum: 20 sq m
+• By road (Table 6-D): 450 (≥30 m) / 250 (18–30 m) / 200 (15–18 m) / 80 (<15 m); row housing 30
+• Industrial: 300 sq m (width 10 m)",,,
+PLOT-2,Plot Sizes (sqm),Group housing / apartment development (sq m),"For Group Housing Scheme :-
+For a plot of land, admeasuring 4000 Sq.m. or more",,,
+PLOT-3,Plot Sizes (sqm),Commercial / Institutional / Other uses (sq m),"Commercial: 30; Industrial (excluding service industries): 300, with minimum width of 10 m; fuel and EV charging stations: as prescribed by concerned authority; other uses: based on permissible construction.",,,
+PLOT-4,Plot Sizes (sqm),Minimum plot size (TOD / high-rise amendments),No uniform TOD-specific minimum identified,,,
+SET-1,Setbacks,"Front, side and rear setbacks (m)","As per road width
+Front: 3–6.0 m by road width (row housing 2.25 m)
+Side / rear: 2–3 m; above table height H/5 (max. 12 m),row housing: Nil",,,
+SET-2,Setbacks,Plot size with nil setbacks (sq m),"Congested area: side / rear nil up to 1,000 sq m",,,
+SET-3,Setbacks,"Setbacks for high-rise, by height (m)","H/5, max. 12 m",,,
+SET-4,Setbacks,"Front setback relaxation (small plots, build-to line, active frontage, road widening)","• Congested areas: front setback nil (4.5–6 m streets) to 2 m (≥12 m)
+• Road widening (≤9 m roads): front margin relaxed, min. 1–2 m from street line
+• Existing building line retained in approved layouts
+• Dead-end road: front margin limited to point-access width",,,
+GC-1,Ground Coverage,Maximum ground coverage (%),"Ground coverage determined by mandatory front, rear and side setbacks.",,,
+GC-2,Ground Coverage,Maximum ground coverage – TOD (as per TOD policies),No separate fixed percentage; governed by marginal distances and applicable development norms,,,
+HT-1,Building Height,Maximum permissible building height (m),Roads below 12 m: maximum height 24 m. Buildings above 24 m require minimum 12 m road width.,,,
+HT-2,Building Height,High-rise threshold,,,,
+OS-1,Open Space,"Minimum open space / recreational area (% of site, threshold)","10% recreational open space for eligible layouts/development of land measuring ≥4,000 sq.m. Educational playground: 40% for first hectare, with progressively reduced marginal percentages of 35%, 30%, 25% and 20% for additional land.",,,
+OS-2,Open Space,"Applicability thresholds and dimensions (sq m, m, %)",-,,,
+PARK-1,Parking,Parking provision criteria,"Cars per flat, by carpet area
+ ≥150 sq.m: 2 cars; 80–below 150: 1 car; above 30–below 80: 1 car per 2 dwellings; below 30: no car parking, Retail/mercantile: 1–2 cars/100 sq.m carpet area; office/IT: 3 cars/200 sq.m;",,,
+PARK-2,Parking,Residential,"Independent bungalow on plots up to 300 sq.m: no separate parking requirement insisted upon. Apartments by carpet area per dwelling: ≥150 sq.m: 2 cars; 80–below 150: 1 car; above 30–below 80: 1 car per 2 dwellings; below 30: no car parking, but scooter parking required. 
+Additional 5% visitor parking.",,,
+PARK-3,Parking,Commercial / Mixed use,"Retail/mercantile: 1–2 cars/100 sq.m carpet area; 
+Office/IT: 3 cars/200 sq.m; 
+Hotels: 1 car/5 guest rooms; Multiplex: 5 cars/40 seats.",,,
+PARK-4,Parking,Industrial,2–3 cars/300 sq.m,,,
+PARK-5,Parking,Institutional / PSP,"Hospitals: 2–3 cars/10 beds; Educational: 1–2 cars/100 sq.m of administrative and public service areas; 
+Assembly: 4 cars/40 seats
+Community hall: 1 car/200sqm carpet area
+Govt. Semi public: 1-2 cars per 100sqm carpet area",,,
+PARK-6,Parking,Transportation,-,,,
+PARK-7,Parking,Recreational / Other uses,Data centres: 1 car/400 sq.m.,,,
