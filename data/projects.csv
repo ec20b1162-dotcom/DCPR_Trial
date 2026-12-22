@@ -1,0 +1,231 @@
+﻿project,measure,unit,file,value,basis,parameter_id,status
+House,Base FAR,ratio,mohua.csv,Set locally,No national figure; set by local plan,FAR-1,Read directly
+House,Base FAR,ratio,gujarat.csv,1.8,R1 zone,FAR-1,Read directly
+House,Base FAR,ratio,maharashtra.csv,1.1,Non-congested area,FAR-1,Read directly
+House,Base FAR,ratio,mumbai.csv,1,Suburbs; Island City is 1.33,FAR-1,Read directly
+House,Base FAR,ratio,delhi-mpd-2047.csv,Not in sheet,1.20-3.50 by plot area; figure for 200 sq m not given,FAR-1,Not in sheet
+House,Base FAR,ratio,haryana.csv,Not in sheet,No figure for plotted houses,FAR-1,Not in sheet
+House,Base FAR,ratio,rajasthan.csv,2,General uses,FAR-1,Read directly
+House,Base FAR,ratio,uttar-pradesh.csv,Not in sheet,1.25-2.0 by plot size; figure for 200 sq m not given,FAR-1,Not in sheet
+House,Base FAR,ratio,andhra-pradesh.csv,No FAR limit,Controlled by height and setbacks,FAR-1,Read directly
+House,Base FAR,ratio,bihar.csv,3,All plots,FAR-1,Read directly
+House,Maximum FAR,ratio,mohua.csv,Set locally,No national maximum,FAR-4,Read directly
+House,Maximum FAR,ratio,gujarat.csv,2.7,R1 zone; road-width table agrees,FAR-4,Read directly
+House,Maximum FAR,ratio,maharashtra.csv,Not in sheet,Slabs start at 12 m road; 9 m not given,FAR-4,Not in sheet
+House,Maximum FAR,ratio,mumbai.csv,2,9 m to below 12 m road,ROW-1,Read directly
+House,Maximum FAR,ratio,delhi-mpd-2047.csv,3.5,"""Plotted: 350"" read as 3.5; may vary by plot size",FAR-4,Interpreted
+House,Maximum FAR,ratio,haryana.csv,Not in sheet,No figure for plotted houses,FAR-4,Not in sheet
+House,Maximum FAR,ratio,rajasthan.csv,No limit,No uniform ceiling for most uses,FAR-4,Read directly
+House,Maximum FAR,ratio,uttar-pradesh.csv,2,Plotted residential capped at 2.0,FAR-4,Read directly
+House,Maximum FAR,ratio,andhra-pradesh.csv,No FAR limit,No numerical maximum,FAR-4,Read directly
+House,Maximum FAR,ratio,bihar.csv,No limit,Above 3.0 must be purchased,FAR-4,Read directly
+House,Maximum height,m,mohua.csv,13.5 + front setback,"1.5 x 9 m road, plus front open space",HT-1,Interpreted
+House,Maximum height,m,gujarat.csv,16.5,9-12 m road,HT-1,Read directly
+House,Maximum height,m,maharashtra.csv,24,Road below 12 m,HT-1,Read directly
+House,Maximum height,m,mumbai.csv,70,Heights of 32-70 m need a 9 m road,ROW-4,Interpreted
+House,Maximum height,m,delhi-mpd-2047.csv,15,Without stilt parking; 17.5 with stilt,HT-1,Read directly
+House,Maximum height,m,haryana.csv,16.5,"Plotted, generally",HT-1,Read directly
+House,Maximum height,m,rajasthan.csv,12.5,Plot above 90-750 sq m: 10-12.5; upper value used,HT-1,Interpreted
+House,Maximum height,m,uttar-pradesh.csv,15,Single-unit plotted house,HT-1,Read directly
+House,Maximum height,m,andhra-pradesh.csv,10,Plot 50-300 sq m,HT-1,Read directly
+House,Maximum height,m,bihar.csv,No limit,No general restriction,HT-1,Read directly
+House,Front setback,m,mohua.csv,Set locally,As per local plan,SET-1,Read directly
+House,Front setback,m,gujarat.csv,2.5,Road up to 9 m,SET-1,Read directly
+House,Front setback,m,maharashtra.csv,Not in sheet,3-6 m by road width; figure for 9 m not given,SET-1,Not in sheet
+House,Front setback,m,mumbai.csv,4.5,Outside Island City,SET-1,Read directly
+House,Front setback,m,delhi-mpd-2047.csv,3,Plot above 100-500 sq m,SET-1,Read directly
+House,Front setback,m,haryana.csv,Not in sheet,1.0-3.0 m; figure for this plot not given,SET-1,Not in sheet
+House,Front setback,m,rajasthan.csv,3,Road below 18 m,SET-1,Read directly
+House,Front setback,m,uttar-pradesh.csv,Not in sheet,1-6 m by plot size; figure for 200 sq m not given,SET-1,Not in sheet
+House,Front setback,m,andhra-pradesh.csv,Not in sheet,1-7 m by plot size; figure for 200 sq m not given,SET-1,Not in sheet
+House,Front setback,m,bihar.csv,0,"Exempt: plot width up to 20 m, height up to 10 m",SET-2,Read directly
+House,Side setback,m,mohua.csv,3,Building height 10 m,SET-1,Read directly
+House,Side setback,m,gujarat.csv,1.5,Plot above 150-300 sq m; one side,SET-1,Read directly
+House,Side setback,m,maharashtra.csv,Not in sheet,2-3 m; exact figure not given,SET-1,Not in sheet
+House,Side setback,m,mumbai.csv,3.6,Residential minimum,SET-1,Read directly
+House,Side setback,m,delhi-mpd-2047.csv,0,Plot up to 250 sq m,SET-1,Read directly
+House,Side setback,m,haryana.csv,0,Sides nil,SET-1,Read directly
+House,Side setback,m,rajasthan.csv,1.5,Plot above 167-225 sq m; one side,SET-1,Read directly
+House,Side setback,m,uttar-pradesh.csv,0,Plot up to 500 sq m,SET-1,Read directly
+House,Side setback,m,andhra-pradesh.csv,Not in sheet,1-7 m by plot size; figure for 200 sq m not given,SET-1,Not in sheet
+House,Side setback,m,bihar.csv,0,"Exempt: plot width up to 20 m, height up to 10 m",SET-2,Read directly
+House,Rear setback,m,mohua.csv,3,Building height 10 m,SET-1,Read directly
+House,Rear setback,m,gujarat.csv,2,Plot above 150-300 sq m,SET-1,Read directly
+House,Rear setback,m,maharashtra.csv,Not in sheet,2-3 m; exact figure not given,SET-1,Not in sheet
+House,Rear setback,m,mumbai.csv,3.6,Residential minimum,SET-1,Read directly
+House,Rear setback,m,delhi-mpd-2047.csv,0,Plot up to 250 sq m,SET-1,Read directly
+House,Rear setback,m,haryana.csv,Not in sheet,1.5-3.0 m; figure for this plot not given,SET-1,Not in sheet
+House,Rear setback,m,rajasthan.csv,2,Plot above 167-225 sq m,SET-1,Read directly
+House,Rear setback,m,uttar-pradesh.csv,1.5,Plot above 150-300 sq m,SET-1,Read directly
+House,Rear setback,m,andhra-pradesh.csv,Not in sheet,1-7 m by plot size; figure for 200 sq m not given,SET-1,Not in sheet
+House,Rear setback,m,bihar.csv,0,"Exempt: plot width up to 20 m, height up to 10 m",SET-2,Read directly
+House,Maximum ground coverage,%,mohua.csv,65,Plot above 50-250 sq m,GC-1,Read directly
+House,Maximum ground coverage,%,gujarat.csv,Not in sheet,Only the Ahmedabad walled city is given,GC-1,Not in sheet
+House,Maximum ground coverage,%,maharashtra.csv,By setbacks,Set by setbacks,GC-1,Read directly
+House,Maximum ground coverage,%,mumbai.csv,By setbacks,No fixed percentage,GC-1,Read directly
+House,Maximum ground coverage,%,delhi-mpd-2047.csv,75,Plot above 100-750 sq m,GC-1,Read directly
+House,Maximum ground coverage,%,haryana.csv,75,"Non-core, plot up to 250 sq m",GC-1,Read directly
+House,Maximum ground coverage,%,rajasthan.csv,By setbacks,"Plot up to 2,500 sq m",GC-1,Read directly
+House,Maximum ground coverage,%,uttar-pradesh.csv,By setbacks,No fixed percentage,GC-1,Read directly
+House,Maximum ground coverage,%,andhra-pradesh.csv,By setbacks,No fixed percentage,GC-1,Read directly
+House,Maximum ground coverage,%,bihar.csv,No rule found,No percentage in the byelaws,GC-1,Read directly
+House,Car parking,cars per house,mohua.csv,Not in sheet,Starts at plots of 250 sq m,PARK-2,Not in sheet
+House,Car parking,cars per house,gujarat.csv,1,Above 100-300 sq m plinth area,PARK-2,Interpreted
+House,Car parking,cars per house,maharashtra.csv,0,Bungalow on plot up to 300 sq m,PARK-2,Read directly
+House,Car parking,cars per house,mumbai.csv,2,Dwelling above 90 sq m carpet,PARK-2,Interpreted
+House,Car parking,cars per house,delhi-mpd-2047.csv,1,Plot up to 250 sq m,PARK-2,Read directly
+House,Car parking,cars per house,haryana.csv,2,"1 per floor for plots of 100-250 sq m, x 2 floors",PARK-2,Interpreted
+House,Car parking,cars per house,rajasthan.csv,1,Plot above 90-225 sq m,PARK-2,Read directly
+House,Car parking,cars per house,uttar-pradesh.csv,1.5,Dwelling above 150 sq m,PARK-2,Read directly
+House,Car parking,cars per house,andhra-pradesh.csv,Not in sheet,Only apartments are given,PARK-2,Not in sheet
+House,Car parking,cars per house,bihar.csv,1,1 per dwelling,PARK-2,Read directly
+Group housing,Minimum plot size,sq m,mohua.csv,3000,Group housing,PLOT-2,Read directly
+Group housing,Minimum plot size,sq m,gujarat.csv,No rule found,No uniform minimum,PLOT-2,Read directly
+Group housing,Minimum plot size,sq m,maharashtra.csv,4000,Group housing scheme,PLOT-2,Interpreted
+Group housing,Minimum plot size,sq m,mumbai.csv,4000,Group housing scheme,PLOT-2,Interpreted
+Group housing,Minimum plot size,sq m,delhi-mpd-2047.csv,3000,General group housing,PLOT-2,Read directly
+Group housing,Minimum plot size,sq m,haryana.csv,4000,"Licensing starts at 4,000",PLOT-2,Read directly
+Group housing,Minimum plot size,sq m,rajasthan.csv,5000,Group housing,PLOT-2,Read directly
+Group housing,Minimum plot size,sq m,uttar-pradesh.csv,1500,"Non-built-up area; 1,000 in built-up",PLOT-2,Read directly
+Group housing,Minimum plot size,sq m,andhra-pradesh.csv,4000,"Group Development Scheme; high-rise alone is 1,500",PLOT-2,Interpreted
+Group housing,Minimum plot size,sq m,bihar.csv,No rule found,No minimum in the byelaws,PLOT-2,Read directly
+Group housing,Minimum road width,m,mohua.csv,20,Multistorey group housing,ROW-2,Read directly
+Group housing,Minimum road width,m,gujarat.csv,9,"Apartments, generally",ROW-2,Read directly
+Group housing,Minimum road width,m,maharashtra.csv,Not in sheet,Only EWS layouts given,ROW-2,Not in sheet
+Group housing,Minimum road width,m,mumbai.csv,Not in sheet,6 m given for ordinary buildings only,ROW-2,Not in sheet
+Group housing,Minimum road width,m,delhi-mpd-2047.csv,18,Group housing,ROW-2,Read directly
+Group housing,Minimum road width,m,haryana.csv,Not in sheet,No entry,ROW-2,Not in sheet
+Group housing,Minimum road width,m,rajasthan.csv,12,Group housing,ROW-2,Read directly
+Group housing,Minimum road width,m,uttar-pradesh.csv,12,Non-built-up area,ROW-2,Read directly
+Group housing,Minimum road width,m,andhra-pradesh.csv,12,Above 100 dwelling units,ROW-2,Read directly
+Group housing,Minimum road width,m,bihar.csv,3.7,Any building; notified plans may differ,ROW-2,Read directly
+Group housing,Base FAR,ratio,mohua.csv,Set locally,No national figure,FAR-1,Read directly
+Group housing,Base FAR,ratio,gujarat.csv,1.8,R1 zone,FAR-1,Read directly
+Group housing,Base FAR,ratio,maharashtra.csv,1.1,Non-congested area,FAR-1,Read directly
+Group housing,Base FAR,ratio,mumbai.csv,1,Suburbs; Island City is 1.33,FAR-1,Read directly
+Group housing,Base FAR,ratio,delhi-mpd-2047.csv,2,Group housing,FAR-1,Read directly
+Group housing,Base FAR,ratio,haryana.csv,1.5 or 1.75,Two figures given; condition not stated,FAR-1,Interpreted
+Group housing,Base FAR,ratio,rajasthan.csv,2,General uses,FAR-1,Read directly
+Group housing,Base FAR,ratio,uttar-pradesh.csv,2.5,Specified non-built-up areas,FAR-1,Read directly
+Group housing,Base FAR,ratio,andhra-pradesh.csv,No FAR limit,Controlled by height and setbacks,FAR-1,Read directly
+Group housing,Base FAR,ratio,bihar.csv,3,All plots,FAR-1,Read directly
+Group housing,Maximum FAR,ratio,mohua.csv,Set locally,No national maximum,FAR-4,Read directly
+Group housing,Maximum FAR,ratio,gujarat.csv,2.7,9 m to below 36 m road,ROW-1,Read directly
+Group housing,Maximum FAR,ratio,maharashtra.csv,2.5,"15-24 m road, municipal corporation",FAR-4,Read directly
+Group housing,Maximum FAR,ratio,mumbai.csv,2.7,18 m to below 27 m road,ROW-1,Read directly
+Group housing,Maximum FAR,ratio,delhi-mpd-2047.csv,2,"""GH: 200"" read as 2.0",FAR-4,Interpreted
+Group housing,Maximum FAR,ratio,haryana.csv,3,With TDR,FAR-4,Read directly
+Group housing,Maximum FAR,ratio,rajasthan.csv,No limit,No uniform ceiling; limited by height rules,FAR-4,Read directly
+Group housing,Maximum FAR,ratio,uttar-pradesh.csv,5,"12 m to below 24 m road, non-built-up; 3.0 in built-up",ROW-1,Read directly
+Group housing,Maximum FAR,ratio,andhra-pradesh.csv,No FAR limit,No numerical maximum,FAR-4,Read directly
+Group housing,Maximum FAR,ratio,bihar.csv,No limit,Above 3.0 must be purchased,FAR-4,Read directly
+Group housing,Maximum height,m,mohua.csv,27 + front setback,"1.5 x 18 m road, plus front open space",HT-1,Interpreted
+Group housing,Maximum height,m,gujarat.csv,45,18-30 m road,HT-1,Read directly
+Group housing,Maximum height,m,maharashtra.csv,70,50-70 m with fire approval; upper value used,ROW-4,Interpreted
+Group housing,Maximum height,m,mumbai.csv,No limit,Above 120 m allowed on 18 m road,HT-1,Interpreted
+Group housing,Maximum height,m,delhi-mpd-2047.csv,No limit,No restriction for group housing,HT-1,Read directly
+Group housing,Maximum height,m,haryana.csv,No limit,Unrestricted for group housing,HT-1,Read directly
+Group housing,Maximum height,m,rajasthan.csv,27 + front setback,"1.5 x 18 m road, plus front setback",HT-2,Interpreted
+Group housing,Maximum height,m,uttar-pradesh.csv,No limit,Unrestricted for group housing,HT-1,Read directly
+Group housing,Maximum height,m,andhra-pradesh.csv,48,18 m road,ROW-4,Read directly
+Group housing,Maximum height,m,bihar.csv,No limit,No general restriction,HT-1,Read directly
+Group housing,Side setback at 45 m height,m,mohua.csv,13,"45 m height; the high-rise row says 9 m, so confirm",SET-1,Interpreted
+Group housing,Side setback at 45 m height,m,gujarat.csv,Not in sheet,6.0-8.0 m; figure for 45 m not given,SET-3,Not in sheet
+Group housing,Side setback at 45 m height,m,maharashtra.csv,9,"Height / 5, maximum 12 m",SET-3,Read directly
+Group housing,Side setback at 45 m height,m,mumbai.csv,11.25,"Height / 4, maximum 12 m",SET-3,Read directly
+Group housing,Side setback at 45 m height,m,delhi-mpd-2047.csv,6,"Plot above 2,000-10,000 sq m; both sides",SET-1,Read directly
+Group housing,Side setback at 45 m height,m,haryana.csv,Not in sheet,No high-rise entry,SET-3,Not in sheet
+Group housing,Side setback at 45 m height,m,rajasthan.csv,9,"Plot above 2,500 sq m",SET-1,Read directly
+Group housing,Side setback at 45 m height,m,uttar-pradesh.csv,Not in sheet,5 m at 15 m height to 15 m at 51 m; 45 m not given,SET-3,Not in sheet
+Group housing,Side setback at 45 m height,m,andhra-pradesh.csv,Not in sheet,8-16 m; figure for 45 m not given,SET-3,Not in sheet
+Group housing,Side setback at 45 m height,m,bihar.csv,6.7,3.7 m plus 0.3 m per extra 3 m above 15 m; one side only,SET-3,Read directly
+Group housing,Maximum ground coverage,%,mohua.csv,35,Range of 25-35%; upper value used,GC-1,Interpreted
+Group housing,Maximum ground coverage,%,gujarat.csv,Not in sheet,Only the Ahmedabad walled city is given,GC-1,Not in sheet
+Group housing,Maximum ground coverage,%,maharashtra.csv,By setbacks,Set by setbacks,GC-1,Read directly
+Group housing,Maximum ground coverage,%,mumbai.csv,By setbacks,No fixed percentage,GC-1,Read directly
+Group housing,Maximum ground coverage,%,delhi-mpd-2047.csv,40,Group housing,GC-1,Read directly
+Group housing,Maximum ground coverage,%,haryana.csv,Not in sheet,35% given for affordable housing and TOD only,GC-1,Not in sheet
+Group housing,Maximum ground coverage,%,rajasthan.csv,40,"Plot above 2,500-10,000 sq m",GC-1,Read directly
+Group housing,Maximum ground coverage,%,uttar-pradesh.csv,By setbacks,No fixed percentage,GC-1,Read directly
+Group housing,Maximum ground coverage,%,andhra-pradesh.csv,By setbacks,No fixed percentage,GC-1,Read directly
+Group housing,Maximum ground coverage,%,bihar.csv,No rule found,No percentage in the byelaws,GC-1,Read directly
+Group housing,Minimum open space,% of site,mohua.csv,Set locally,No single percentage,OS-1,Read directly
+Group housing,Minimum open space,% of site,gujarat.csv,10,General development,OS-1,Read directly
+Group housing,Minimum open space,% of site,maharashtra.csv,10,"Land of 4,000 sq m and above",OS-1,Read directly
+Group housing,Minimum open space,% of site,mumbai.csv,Not in sheet,No entry,OS-1,Not in sheet
+Group housing,Minimum open space,% of site,delhi-mpd-2047.csv,Not in sheet,Only TOD and special schemes given,OS-1,Not in sheet
+Group housing,Minimum open space,% of site,haryana.csv,15,Group housing,OS-1,Read directly
+Group housing,Minimum open space,% of site,rajasthan.csv,10,"Plot 750-5,000 sq m, BAR up to 3",OS-1,Read directly
+Group housing,Minimum open space,% of site,uttar-pradesh.csv,10 or 15,"10% with a Zonal Development Plan, 15% without",OS-1,Read directly
+Group housing,Minimum open space,% of site,andhra-pradesh.csv,10,Group Development Scheme and high-rise,OS-1,Read directly
+Group housing,Minimum open space,% of site,bihar.csv,No rule found,No percentage in the byelaws,OS-1,Read directly
+Group housing,Car parking,cars per flat,mohua.csv,2,2 per 100 sq m,PARK-2,Read directly
+Group housing,Car parking,cars per flat,gujarat.csv,20% of floor area,"Share of utilised FSI, not cars",PARK-1,Read directly
+Group housing,Car parking,cars per flat,maharashtra.csv,1,80 to below 150 sq m carpet; visitors extra,PARK-2,Read directly
+Group housing,Car parking,cars per flat,mumbai.csv,1,Above 60-90 sq m carpet; visitors extra,PARK-2,Read directly
+Group housing,Car parking,cars per flat,delhi-mpd-2047.csv,1,40-100 sq m carpet,PARK-2,Read directly
+Group housing,Car parking,cars per flat,haryana.csv,1.5,Per dwelling unit,PARK-2,Read directly
+Group housing,Car parking,cars per flat,rajasthan.csv,1,"1 per 115 sq m, minimum 1 per unit; visitors extra",PARK-2,Read directly
+Group housing,Car parking,cars per flat,uttar-pradesh.csv,1,Above 50-100 sq m floor area; visitors extra,PARK-2,Read directly
+Group housing,Car parking,cars per flat,andhra-pradesh.csv,20% of floor area,"Share of total built-up area, not cars",PARK-2,Read directly
+Group housing,Car parking,cars per flat,bihar.csv,1,1 per dwelling,PARK-2,Read directly
+Office building,Minimum road width,m,mohua.csv,12,Buildings under fire-safety clause,ROW-3,Interpreted
+Office building,Minimum road width,m,gujarat.csv,9,Basic commercial; larger uses need more,ROW-3,Interpreted
+Office building,Minimum road width,m,maharashtra.csv,12,Non-congested area,ROW-3,Read directly
+Office building,Minimum road width,m,mumbai.csv,Not in sheet,Only special and assembly buildings given,ROW-3,Not in sheet
+Office building,Minimum road width,m,delhi-mpd-2047.csv,Not in sheet,12-30 m by type of commercial centre,ROW-3,Not in sheet
+Office building,Minimum road width,m,haryana.csv,Not in sheet,No office figure,ROW-3,Not in sheet
+Office building,Minimum road width,m,rajasthan.csv,Not in sheet,No office figure,ROW-3,Not in sheet
+Office building,Minimum road width,m,uttar-pradesh.csv,12,Commercial complexes and offices,ROW-3,Read directly
+Office building,Minimum road width,m,andhra-pradesh.csv,12,Commercial complexes and offices,ROW-3,Read directly
+Office building,Minimum road width,m,bihar.csv,3.7,Any building; notified plans may differ,ROW-3,Read directly
+Office building,Base FAR,ratio,mohua.csv,Set locally,No national figure,FAR-1,Read directly
+Office building,Base FAR,ratio,gujarat.csv,1.8,Commercial C1,FAR-1,Read directly
+Office building,Base FAR,ratio,maharashtra.csv,1.1,Non-congested area,FAR-1,Read directly
+Office building,Base FAR,ratio,mumbai.csv,1,Suburbs; Island City is 1.33,FAR-1,Read directly
+Office building,Base FAR,ratio,delhi-mpd-2047.csv,Not in sheet,No commercial figure,FAR-1,Not in sheet
+Office building,Base FAR,ratio,haryana.csv,1.75,Commercial,FAR-1,Read directly
+Office building,Base FAR,ratio,rajasthan.csv,2,General uses,FAR-1,Read directly
+Office building,Base FAR,ratio,uttar-pradesh.csv,Not in sheet,No commercial figure,FAR-1,Not in sheet
+Office building,Base FAR,ratio,andhra-pradesh.csv,No FAR limit,Controlled by height and setbacks,FAR-1,Read directly
+Office building,Base FAR,ratio,bihar.csv,3,All plots,FAR-1,Read directly
+Office building,Maximum FAR,ratio,mohua.csv,Set locally,No national maximum,FAR-4,Read directly
+Office building,Maximum FAR,ratio,gujarat.csv,2.7,Commercial C1,FAR-4,Read directly
+Office building,Maximum FAR,ratio,maharashtra.csv,2.5,"15-24 m road, municipal corporation",FAR-4,Read directly
+Office building,Maximum FAR,ratio,mumbai.csv,2.7,18 m to below 27 m road,ROW-1,Read directly
+Office building,Maximum FAR,ratio,delhi-mpd-2047.csv,2,"""200"" for community / district centres read as 2.0",FAR-4,Interpreted
+Office building,Maximum FAR,ratio,haryana.csv,3,"Commercial, with TDR",FAR-4,Read directly
+Office building,Maximum FAR,ratio,rajasthan.csv,No limit,No uniform ceiling; limited by height rules,FAR-4,Read directly
+Office building,Maximum FAR,ratio,uttar-pradesh.csv,5,"12 m to below 24 m road, non-built-up; use not stated",ROW-1,Interpreted
+Office building,Maximum FAR,ratio,andhra-pradesh.csv,No FAR limit,No numerical maximum,FAR-4,Read directly
+Office building,Maximum FAR,ratio,bihar.csv,No limit,Above 3.0 must be purchased,FAR-4,Read directly
+Office building,Maximum height,m,mohua.csv,27 + front setback,"1.5 x 18 m road, plus front open space",HT-1,Interpreted
+Office building,Maximum height,m,gujarat.csv,45,18-30 m road,HT-1,Read directly
+Office building,Maximum height,m,maharashtra.csv,70,50-70 m with fire approval; upper value used,ROW-4,Interpreted
+Office building,Maximum height,m,mumbai.csv,No limit,Above 120 m allowed on 18 m road,HT-1,Interpreted
+Office building,Maximum height,m,delhi-mpd-2047.csv,No limit,Community and district centres,HT-1,Interpreted
+Office building,Maximum height,m,haryana.csv,No limit,Generally unrestricted for specified categories,HT-1,Interpreted
+Office building,Maximum height,m,rajasthan.csv,15,"Plot above 750-1,000 sq m: 10-15; upper value used",HT-1,Interpreted
+Office building,Maximum height,m,uttar-pradesh.csv,No limit,Unrestricted for commercial complexes,HT-1,Read directly
+Office building,Maximum height,m,andhra-pradesh.csv,15,"Plot 500-1,000 sq m: 12-15; upper value used",HT-1,Interpreted
+Office building,Maximum height,m,bihar.csv,No limit,No general restriction,HT-1,Read directly
+Office building,Maximum ground coverage,%,mohua.csv,40,Commercial,GC-1,Read directly
+Office building,Maximum ground coverage,%,gujarat.csv,Not in sheet,Only the Ahmedabad walled city is given,GC-1,Not in sheet
+Office building,Maximum ground coverage,%,maharashtra.csv,By setbacks,Set by setbacks,GC-1,Read directly
+Office building,Maximum ground coverage,%,mumbai.csv,By setbacks,No fixed percentage,GC-1,Read directly
+Office building,Maximum ground coverage,%,delhi-mpd-2047.csv,Not in sheet,No commercial figure,GC-1,Not in sheet
+Office building,Maximum ground coverage,%,haryana.csv,Not in sheet,40-100% in core areas only,GC-1,Not in sheet
+Office building,Maximum ground coverage,%,rajasthan.csv,By setbacks,"Commercial plot up to 2,500 sq m",GC-1,Read directly
+Office building,Maximum ground coverage,%,uttar-pradesh.csv,By setbacks,No fixed percentage,GC-1,Read directly
+Office building,Maximum ground coverage,%,andhra-pradesh.csv,By setbacks,No fixed percentage,GC-1,Read directly
+Office building,Maximum ground coverage,%,bihar.csv,No rule found,No percentage in the byelaws,GC-1,Read directly
+Office building,Car parking,cars per 100 sq m,mohua.csv,3,Commercial centres; no office-only figure,PARK-3,Interpreted
+Office building,Car parking,cars per 100 sq m,gujarat.csv,40% of floor area,"Plot above 750-2,000 sq m; share of utilised FSI",PARK-3,Read directly
+Office building,Car parking,cars per 100 sq m,maharashtra.csv,1.5,Offices: 3 per 200 sq m,PARK-3,Read directly
+Office building,Car parking,cars per 100 sq m,mumbai.csv,2.67,"Offices: 1 per 37.5 sq m for first 1,500 sq m",PARK-3,Read directly
+Office building,Car parking,cars per 100 sq m,delhi-mpd-2047.csv,3,Community and district centres,PARK-3,Interpreted
+Office building,Car parking,cars per 100 sq m,haryana.csv,1.33,Offices: 1 per 75 sq m,PARK-3,Read directly
+Office building,Car parking,cars per 100 sq m,rajasthan.csv,1.33,Commercial complexes: 1 per 75 sq m; visitors extra,PARK-3,Interpreted
+Office building,Car parking,cars per 100 sq m,uttar-pradesh.csv,2,Offices in metros; 1.5 elsewhere,PARK-3,Read directly
+Office building,Car parking,cars per 100 sq m,andhra-pradesh.csv,30% of floor area,Offices in municipal corporations; share of built-up area,PARK-3,Read directly
+Office building,Car parking,cars per 100 sq m,bihar.csv,1,1 per 100 sq m,PARK-3,Read directly
